@@ -1,0 +1,2620 @@
+2025-11-26 22:34:48,622 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 22:34:48,688 - INFO - Screen resolution: 1440x900
+2025-11-26 22:34:48,688 - INFO - Attempting to open camera 0...
+2025-11-26 22:34:50,087 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 22:34:51,096 - INFO - Camera configured: 640x480
+2025-11-26 22:34:51,096 - INFO - Help displayed
+2025-11-26 22:34:52,102 - WARNING - Failed to grab frame
+2025-11-26 22:34:53,107 - WARNING - Failed to grab frame
+2025-11-26 22:34:59,044 - INFO - Right click executed
+2025-11-26 22:34:59,875 - INFO - Right click executed
+2025-11-26 22:35:00,676 - INFO - Right click executed
+2025-11-26 22:35:03,873 - INFO - Scroll down executed
+2025-11-26 22:35:11,479 - INFO - Scroll up executed
+2025-11-26 22:35:12,307 - INFO - Left click executed
+2025-11-26 22:35:13,139 - INFO - Left click executed
+2025-11-26 22:35:13,971 - INFO - Scroll up executed
+2025-11-26 22:35:14,771 - INFO - Scroll up executed
+2025-11-26 22:35:15,603 - INFO - Scroll up executed
+2025-11-26 22:35:16,404 - INFO - Left click executed
+2025-11-26 22:35:17,237 - INFO - Left click executed
+2025-11-26 22:35:21,274 - INFO - Scroll up executed
+2025-11-26 22:35:22,101 - INFO - Left click executed
+2025-11-26 22:35:22,933 - INFO - Left click executed
+2025-11-26 22:35:23,767 - INFO - Scroll down executed
+2025-11-26 22:35:29,164 - INFO - User requested quit
+2025-11-26 22:35:29,266 - INFO - Saved configuration to config.json
+2025-11-26 22:35:29,267 - INFO - Application shutdown complete
+2025-11-26 22:37:52,930 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 22:37:54,493 - INFO - Loaded configuration from config.json
+2025-11-26 22:37:54,556 - INFO - Screen resolution: 1440x900
+2025-11-26 22:37:54,556 - INFO - Attempting to open camera 0...
+2025-11-26 22:37:55,932 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 22:37:56,942 - INFO - Camera configured: 640x480
+2025-11-26 22:37:56,943 - INFO - Help displayed
+2025-11-26 22:37:57,948 - WARNING - Failed to grab frame
+2025-11-26 22:38:09,659 - INFO - Left click executed
+2025-11-26 22:38:12,188 - INFO - Right click executed
+2025-11-26 22:38:16,366 - INFO - Right click executed
+2025-11-26 22:38:17,184 - INFO - Right click executed
+2025-11-26 22:38:18,018 - INFO - Right click executed
+2025-11-26 22:38:21,221 - INFO - Drag started
+2025-11-26 22:38:21,457 - INFO - Drag ended
+2025-11-26 22:38:21,671 - INFO - Right click executed
+2025-11-26 22:38:24,521 - INFO - Right click executed
+2025-11-26 22:38:24,701 - INFO - Drag started
+2025-11-26 22:38:24,991 - INFO - Drag ended
+2025-11-26 22:38:38,814 - INFO - Scroll down executed
+2025-11-26 22:38:44,579 - INFO - Scroll down executed
+2025-11-26 22:39:10,066 - INFO - Scroll down executed
+2025-11-26 22:39:10,996 - INFO - Right click executed
+2025-11-26 22:39:15,899 - INFO - Scroll down executed
+2025-11-26 22:39:16,828 - INFO - Right click executed
+2025-11-26 22:39:17,628 - INFO - Right click executed
+2025-11-26 22:39:18,461 - INFO - Right click executed
+2025-11-26 22:39:20,126 - INFO - Right click executed
+2025-11-26 22:39:20,927 - INFO - Right click executed
+2025-11-26 22:39:22,163 - INFO - Scroll down executed
+2025-11-26 22:39:26,494 - INFO - Right click executed
+2025-11-26 22:39:33,225 - INFO - Left click executed
+2025-11-26 22:40:02,674 - INFO - Drag started
+2025-11-26 22:40:03,046 - INFO - Drag ended
+2025-11-26 22:40:03,159 - INFO - Scroll down executed
+2025-11-26 22:40:03,327 - INFO - Drag started
+2025-11-26 22:40:03,494 - INFO - Drag ended
+2025-11-26 22:40:03,973 - INFO - Drag started
+2025-11-26 22:40:18,047 - INFO - Drag ended
+2025-11-26 22:40:26,871 - INFO - Right click executed
+2025-11-26 22:40:27,050 - INFO - Drag started
+2025-11-26 22:40:32,398 - INFO - Drag ended
+2025-11-26 22:40:32,511 - INFO - Scroll up executed
+2025-11-26 22:40:33,327 - INFO - Scroll up executed
+2025-11-26 22:40:34,159 - INFO - Scroll up executed
+2025-11-26 22:40:34,960 - INFO - Scroll up executed
+2025-11-26 22:40:39,431 - INFO - Drag started
+2025-11-26 22:40:40,997 - INFO - Drag ended
+2025-11-26 22:40:42,926 - INFO - Drag started
+2025-11-26 22:40:44,695 - INFO - Drag ended
+2025-11-26 22:40:44,908 - INFO - Right click executed
+2025-11-26 22:40:45,722 - INFO - Right click executed
+2025-11-26 22:40:46,524 - INFO - Right click executed
+2025-11-26 22:40:47,357 - INFO - Right click executed
+2025-11-26 22:40:48,187 - INFO - Right click executed
+2025-11-26 22:40:50,227 - INFO - Scroll up executed
+2025-11-26 22:40:51,053 - INFO - Scroll up executed
+2025-11-26 22:40:51,853 - INFO - Scroll up executed
+2025-11-26 22:40:52,653 - INFO - Scroll up executed
+2025-11-26 22:40:53,487 - INFO - Scroll up executed
+2025-11-26 22:40:54,320 - INFO - Scroll up executed
+2025-11-26 22:40:55,153 - INFO - Scroll up executed
+2025-11-26 22:40:55,986 - INFO - Scroll up executed
+2025-11-26 22:40:56,818 - INFO - Scroll up executed
+2025-11-26 22:40:59,622 - INFO - Scroll up executed
+2025-11-26 22:41:00,449 - INFO - Scroll up executed
+2025-11-26 22:41:01,283 - INFO - Scroll up executed
+2025-11-26 22:41:02,116 - INFO - Scroll up executed
+2025-11-26 22:41:02,949 - INFO - Scroll up executed
+2025-11-26 22:41:03,782 - INFO - Scroll up executed
+2025-11-26 22:41:04,614 - INFO - Scroll up executed
+2025-11-26 22:41:05,414 - INFO - Scroll up executed
+2025-11-26 22:41:06,247 - INFO - Scroll up executed
+2025-11-26 22:41:07,080 - INFO - Scroll up executed
+2025-11-26 22:41:07,911 - INFO - Scroll up executed
+2025-11-26 22:41:08,712 - INFO - Scroll up executed
+2025-11-26 22:41:09,545 - INFO - Scroll up executed
+2025-11-26 22:41:10,377 - INFO - Scroll up executed
+2025-11-26 22:41:45,279 - INFO - Scroll up executed
+2025-11-26 22:41:46,197 - INFO - Right click executed
+2025-11-26 22:41:46,997 - INFO - Right click executed
+2025-11-26 22:41:47,802 - INFO - Right click executed
+2025-11-26 22:41:51,001 - INFO - Right click executed
+2025-11-26 22:41:52,393 - INFO - Drag started
+2025-11-26 22:41:53,896 - INFO - Drag ended
+2025-11-26 22:41:54,109 - INFO - Right click executed
+2025-11-26 22:41:58,963 - INFO - Right click executed
+2025-11-26 22:41:59,143 - INFO - Drag started
+2025-11-26 22:41:59,310 - INFO - Drag ended
+2025-11-26 22:42:00,563 - INFO - Right click executed
+2025-11-26 22:42:00,745 - INFO - Drag started
+2025-11-26 22:42:01,362 - INFO - Drag ended
+2025-11-26 22:42:01,575 - INFO - Right click executed
+2025-11-26 22:42:03,163 - INFO - Right click executed
+2025-11-26 22:42:03,990 - INFO - Right click executed
+2025-11-26 22:42:07,655 - INFO - Drag started
+2025-11-26 22:42:09,356 - INFO - Drag ended
+2025-11-26 22:42:09,570 - INFO - Right click executed
+2025-11-26 22:42:10,388 - INFO - Right click executed
+2025-11-26 22:42:11,222 - INFO - Right click executed
+2025-11-26 22:42:12,053 - INFO - Right click executed
+2025-11-26 22:42:13,192 - INFO - Right click executed
+2025-11-26 22:42:14,020 - INFO - Right click executed
+2025-11-26 22:42:17,889 - INFO - Scroll down executed
+2025-11-26 22:42:18,818 - INFO - Right click executed
+2025-11-26 22:42:19,651 - INFO - Right click executed
+2025-11-26 22:42:20,451 - INFO - Right click executed
+2025-11-26 22:42:27,147 - INFO - Right click executed
+2025-11-26 22:42:34,016 - INFO - Right click executed
+2025-11-26 22:42:53,206 - INFO - Right click executed
+2025-11-26 22:42:53,934 - INFO - Scroll up executed
+2025-11-26 22:42:54,805 - INFO - Scroll up executed
+2025-11-26 22:42:58,432 - INFO - Right click executed
+2025-11-26 22:42:59,267 - INFO - Right click executed
+2025-11-26 22:43:00,203 - INFO - Scroll up executed
+2025-11-26 22:43:04,697 - INFO - Right click executed
+2025-11-26 22:43:05,527 - INFO - Right click executed
+2025-11-26 22:43:11,734 - INFO - Right click executed
+2025-11-26 22:43:13,999 - INFO - Right click executed
+2025-11-26 22:43:20,196 - INFO - Right click executed
+2025-11-26 22:43:21,863 - INFO - Right click executed
+2025-11-26 22:43:27,061 - INFO - Right click executed
+2025-11-26 22:43:30,787 - INFO - Right click executed
+2025-11-26 22:43:31,251 - INFO - Drag started
+2025-11-26 22:43:33,825 - INFO - Drag ended
+2025-11-26 22:43:40,717 - INFO - Right click executed
+2025-11-26 22:43:43,048 - INFO - Drag started
+2025-11-26 22:44:44,354 - INFO - User requested quit
+2025-11-26 22:44:46,543 - INFO - Saved configuration to config.json
+2025-11-26 22:44:46,543 - INFO - Application shutdown complete
+2025-11-26 22:50:04,923 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 22:50:07,181 - INFO - Loaded configuration from config.json
+2025-11-26 22:50:07,274 - INFO - Screen resolution: 1440x900
+2025-11-26 22:50:07,274 - INFO - Attempting to open camera 0...
+2025-11-26 22:50:10,877 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 22:50:11,887 - INFO - Camera configured: 640x480
+2025-11-26 22:50:11,887 - INFO - Help displayed
+2025-11-26 22:50:12,892 - WARNING - Failed to grab frame
+2025-11-26 22:50:21,297 - INFO - Right click executed
+2025-11-26 22:50:21,462 - INFO - Drag started
+2025-11-26 22:50:24,162 - INFO - Drag ended
+2025-11-26 22:50:24,375 - INFO - Right click executed
+2025-11-26 22:50:27,396 - INFO - Right click executed
+2025-11-26 22:50:38,433 - INFO - Scroll down executed
+2025-11-26 22:50:44,563 - INFO - Scroll up executed
+2025-11-26 22:50:45,391 - INFO - Scroll up executed
+2025-11-26 22:50:46,223 - INFO - Scroll up executed
+2025-11-26 22:50:47,056 - INFO - Scroll up executed
+2025-11-26 22:50:47,889 - INFO - Scroll up executed
+2025-11-26 22:50:48,689 - INFO - Scroll up executed
+2025-11-26 22:50:49,522 - INFO - Left click executed
+2025-11-26 22:50:50,456 - INFO - Right click executed
+2025-11-26 22:50:51,156 - INFO - Scroll up executed
+2025-11-26 22:50:51,988 - INFO - Scroll up executed
+2025-11-26 22:50:52,821 - INFO - Scroll up executed
+2025-11-26 22:50:53,755 - INFO - Right click executed
+2025-11-26 22:50:57,792 - INFO - Right click executed
+2025-11-26 22:51:00,254 - INFO - Right click executed
+2025-11-26 22:51:03,721 - INFO - Right click executed
+2025-11-26 22:51:14,218 - INFO - Right click executed
+2025-11-26 22:51:16,350 - INFO - Right click executed
+2025-11-26 22:51:20,444 - INFO - Scroll up executed
+2025-11-26 22:51:21,377 - INFO - Right click executed
+2025-11-26 22:51:24,246 - INFO - Right click executed
+2025-11-26 22:51:31,605 - INFO - Right click executed
+2025-11-26 22:51:32,436 - INFO - Right click executed
+2025-11-26 22:51:35,839 - INFO - Scroll up executed
+2025-11-26 22:51:36,770 - INFO - Right click executed
+2025-11-26 22:51:37,602 - INFO - Right click executed
+2025-11-26 22:51:38,335 - INFO - Scroll up executed
+2025-11-26 22:51:41,601 - INFO - Right click executed
+2025-11-26 22:51:46,731 - INFO - Right click executed
+2025-11-26 22:51:47,435 - INFO - Scroll up executed
+2025-11-26 22:51:48,262 - INFO - Scroll up executed
+2025-11-26 22:51:53,594 - INFO - Right click executed
+2025-11-26 22:51:57,425 - INFO - Right click executed
+2025-11-26 22:52:18,717 - INFO - Right click executed
+2025-11-26 22:52:19,550 - INFO - Right click executed
+2025-11-26 22:52:20,383 - INFO - Right click executed
+2025-11-26 22:52:21,216 - INFO - Right click executed
+2025-11-26 22:52:22,049 - INFO - Right click executed
+2025-11-26 22:52:24,751 - INFO - Left click executed
+2025-11-26 22:52:25,579 - INFO - Left click executed
+2025-11-26 22:52:26,379 - INFO - Left click executed
+2025-11-26 22:52:27,212 - INFO - Left click executed
+2025-11-26 22:52:32,044 - INFO - Right click executed
+2025-11-26 22:52:32,844 - INFO - Right click executed
+2025-11-26 22:52:33,650 - INFO - Right click executed
+2025-11-26 22:52:38,415 - INFO - Right click executed
+2025-11-26 22:52:53,077 - INFO - Left click executed
+2025-11-26 22:52:53,900 - INFO - Left click executed
+2025-11-26 22:52:56,843 - INFO - Right click executed
+2025-11-26 22:52:57,012 - INFO - Drag started
+2025-11-26 22:52:57,181 - INFO - Drag ended
+2025-11-26 22:52:59,640 - INFO - Right click executed
+2025-11-26 22:52:59,820 - INFO - Drag started
+2025-11-26 22:53:00,109 - INFO - Drag ended
+2025-11-26 22:53:01,601 - INFO - Drag started
+2025-11-26 22:53:02,638 - INFO - Drag ended
+2025-11-26 22:53:02,851 - INFO - Right click executed
+2025-11-26 22:53:06,069 - INFO - Scroll down executed
+2025-11-26 22:53:06,249 - INFO - Drag started
+2025-11-26 22:53:09,601 - INFO - Drag ended
+2025-11-26 22:53:09,815 - INFO - Right click executed
+2025-11-26 22:53:13,732 - INFO - Right click executed
+2025-11-26 22:53:16,164 - INFO - Scroll down executed
+2025-11-26 22:53:17,092 - INFO - Right click executed
+2025-11-26 22:53:18,626 - INFO - Right click executed
+2025-11-26 22:53:19,455 - INFO - Right click executed
+2025-11-26 22:53:27,093 - INFO - Left click executed
+2025-11-26 22:53:27,921 - INFO - Left click executed
+2025-11-26 22:53:37,321 - INFO - Left click executed
+2025-11-26 22:53:46,063 - INFO - Right click executed
+2025-11-26 22:53:55,181 - INFO - Scroll down executed
+2025-11-26 22:53:57,308 - INFO - Scroll down executed
+2025-11-26 22:53:59,307 - INFO - Drag started
+2025-11-26 22:53:59,489 - INFO - Drag ended
+2025-11-26 22:53:59,847 - INFO - Left click executed
+2025-11-26 22:54:02,173 - INFO - Scroll down executed
+2025-11-26 22:54:03,944 - INFO - Left click executed
+2025-11-26 22:54:13,170 - INFO - Right click executed
+2025-11-26 22:54:16,601 - INFO - Right click executed
+2025-11-26 22:54:17,433 - INFO - Right click executed
+2025-11-26 22:54:20,469 - INFO - Scroll up executed
+2025-11-26 22:54:21,296 - INFO - Scroll up executed
+2025-11-26 22:54:22,099 - INFO - Scroll up executed
+2025-11-26 22:54:22,899 - INFO - Scroll up executed
+2025-11-26 22:54:23,732 - INFO - Scroll up executed
+2025-11-26 22:54:24,564 - INFO - Scroll up executed
+2025-11-26 22:54:25,397 - INFO - Left click executed
+2025-11-26 22:54:26,198 - INFO - Scroll up executed
+2025-11-26 22:54:27,030 - INFO - Scroll up executed
+2025-11-26 22:54:27,864 - INFO - Scroll up executed
+2025-11-26 22:54:28,696 - INFO - Scroll up executed
+2025-11-26 22:54:30,361 - INFO - Scroll down executed
+2025-11-26 22:54:31,195 - INFO - Scroll down executed
+2025-11-26 22:54:32,027 - INFO - Scroll down executed
+2025-11-26 22:54:32,860 - INFO - Scroll down executed
+2025-11-26 22:54:33,693 - INFO - Scroll down executed
+2025-11-26 22:54:34,527 - INFO - Scroll down executed
+2025-11-26 22:54:35,360 - INFO - Scroll down executed
+2025-11-26 22:54:36,191 - INFO - Scroll up executed
+2025-11-26 22:54:37,024 - INFO - Scroll up executed
+2025-11-26 22:54:37,857 - INFO - Scroll down executed
+2025-11-26 22:54:38,690 - INFO - Scroll down executed
+2025-11-26 22:54:39,522 - INFO - Scroll down executed
+2025-11-26 22:54:40,357 - INFO - Scroll down executed
+2025-11-26 22:54:41,189 - INFO - Scroll down executed
+2025-11-26 22:54:42,022 - INFO - Scroll up executed
+2025-11-26 22:54:42,855 - INFO - Left click executed
+2025-11-26 22:54:43,655 - INFO - Scroll up executed
+2025-11-26 22:54:44,488 - INFO - Scroll up executed
+2025-11-26 22:54:47,755 - INFO - Scroll down executed
+2025-11-26 22:54:48,588 - INFO - Scroll down executed
+2025-11-26 22:54:56,157 - INFO - Left click executed
+2025-11-26 22:55:03,216 - INFO - Left click executed
+2025-11-26 22:55:04,048 - INFO - Left click executed
+2025-11-26 22:55:10,081 - INFO - Left click executed
+2025-11-26 22:55:12,473 - INFO - User requested quit
+2025-11-26 22:55:13,843 - INFO - Saved configuration to config.json
+2025-11-26 22:55:13,843 - INFO - Application shutdown complete
+2025-11-26 22:59:47,701 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 22:59:47,702 - INFO - Loaded configuration from config.json
+2025-11-26 22:59:47,768 - INFO - Screen resolution: 1440x900
+2025-11-26 22:59:47,769 - INFO - Attempting to open camera 0...
+2025-11-26 22:59:51,419 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 22:59:51,523 - INFO - Camera configured: 640x480
+2025-11-26 22:59:51,523 - INFO - Help displayed
+2025-11-26 23:00:17,810 - INFO - Right click executed
+2025-11-26 23:00:17,985 - INFO - Drag started
+2025-11-26 23:00:19,071 - INFO - Drag ended
+2025-11-26 23:00:19,284 - INFO - Right click executed
+2025-11-26 23:00:19,455 - INFO - Drag started
+2025-11-26 23:00:21,273 - INFO - Drag ended
+2025-11-26 23:00:21,487 - INFO - Right click executed
+2025-11-26 23:00:22,301 - INFO - Right click executed
+2025-11-26 23:00:25,467 - INFO - Right click executed
+2025-11-26 23:00:28,271 - INFO - Right click executed
+2025-11-26 23:00:28,455 - INFO - Drag started
+2025-11-26 23:00:28,804 - INFO - Drag ended
+2025-11-26 23:00:29,096 - INFO - Right click executed
+2025-11-26 23:00:31,300 - INFO - Right click executed
+2025-11-26 23:00:39,900 - INFO - Left click executed
+2025-11-26 23:00:43,331 - INFO - Left click executed
+2025-11-26 23:00:50,795 - INFO - Left click executed
+2025-11-26 23:00:51,622 - INFO - Left click executed
+2025-11-26 23:00:53,128 - INFO - Left click executed
+2025-11-26 23:00:54,720 - INFO - Application paused
+2025-11-26 23:03:00,236 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:03:00,237 - INFO - Loaded configuration from config.json
+2025-11-26 23:03:00,309 - INFO - Saved app configurations
+2025-11-26 23:03:00,309 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:03:00,309 - INFO - Screen resolution: 1440x900
+2025-11-26 23:03:00,309 - INFO - Attempting to open camera 0...
+2025-11-26 23:03:01,617 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:03:01,720 - INFO - Camera configured: 640x480
+2025-11-26 23:03:01,720 - INFO - Help displayed
+2025-11-26 23:03:17,606 - INFO - User requested quit
+2025-11-26 23:03:17,698 - INFO - Saved configuration to config.json
+2025-11-26 23:03:17,699 - INFO - Application shutdown complete
+2025-11-26 23:04:04,221 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:04:04,221 - INFO - Loaded configuration from config.json
+2025-11-26 23:04:04,266 - INFO - Loaded 6 app configurations
+2025-11-26 23:04:04,266 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:04:04,267 - INFO - Screen resolution: 1440x900
+2025-11-26 23:04:04,267 - INFO - Attempting to open camera 0...
+2025-11-26 23:04:05,552 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:04:05,653 - INFO - Camera configured: 640x480
+2025-11-26 23:04:05,653 - INFO - Help displayed
+2025-11-26 23:04:10,614 - INFO - Scroll up executed
+2025-11-26 23:04:11,440 - INFO - Scroll up executed
+2025-11-26 23:04:12,243 - INFO - Scroll down executed
+2025-11-26 23:04:12,616 - INFO - Drag started
+2025-11-26 23:04:23,874 - INFO - Drag ended
+2025-11-26 23:04:23,987 - INFO - Fist click executed
+2025-11-26 23:04:24,801 - INFO - Fist click executed
+2025-11-26 23:04:25,434 - INFO - Drag started
+2025-11-26 23:04:30,539 - INFO - Drag ended
+2025-11-26 23:04:30,652 - INFO - Fist click executed
+2025-11-26 23:04:31,465 - INFO - Fist click executed
+2025-11-26 23:04:31,642 - INFO - Drag started
+2025-11-26 23:04:37,869 - INFO - Drag ended
+2025-11-26 23:04:37,982 - INFO - Fist click executed
+2025-11-26 23:04:38,796 - INFO - Fist click executed
+2025-11-26 23:04:40,700 - INFO - Fist click executed
+2025-11-26 23:04:43,570 - INFO - Right click executed
+2025-11-26 23:04:44,395 - INFO - Right click executed
+2025-11-26 23:04:45,228 - INFO - Right click executed
+2025-11-26 23:04:46,060 - INFO - Right click executed
+2025-11-26 23:04:46,565 - INFO - Drag started
+2025-11-26 23:04:46,934 - INFO - Drag ended
+2025-11-26 23:04:47,046 - INFO - Scroll down executed
+2025-11-26 23:04:47,364 - INFO - Drag started
+2025-11-26 23:04:53,928 - INFO - Drag ended
+2025-11-26 23:04:54,041 - INFO - Scroll down executed
+2025-11-26 23:04:55,562 - INFO - Drag started
+2025-11-26 23:04:56,328 - INFO - Drag ended
+2025-11-26 23:04:56,763 - INFO - Drag started
+2025-11-26 23:04:58,063 - INFO - Drag ended
+2025-11-26 23:04:58,276 - INFO - Right click executed
+2025-11-26 23:04:59,091 - INFO - Right click executed
+2025-11-26 23:04:59,461 - INFO - Drag started
+2025-11-26 23:05:01,294 - INFO - Drag ended
+2025-11-26 23:05:01,407 - INFO - Fist click executed
+2025-11-26 23:05:06,821 - INFO - Right click executed
+2025-11-26 23:05:07,653 - INFO - Right click executed
+2025-11-26 23:05:08,367 - INFO - Fist click executed
+2025-11-26 23:05:15,287 - INFO - Right click executed
+2025-11-26 23:05:16,116 - INFO - Right click executed
+2025-11-26 23:05:17,720 - INFO - Right click executed
+2025-11-26 23:05:18,548 - INFO - Right click executed
+2025-11-26 23:05:21,886 - INFO - Right click executed
+2025-11-26 23:05:25,017 - INFO - Right click executed
+2025-11-26 23:05:25,845 - INFO - Right click executed
+2025-11-26 23:05:34,505 - INFO - Fist click executed
+2025-11-26 23:05:38,944 - INFO - Right click executed
+2025-11-26 23:05:44,474 - INFO - Fist click executed
+2025-11-26 23:05:50,274 - INFO - Fist click executed
+2025-11-26 23:05:53,704 - INFO - Fist click executed
+2025-11-26 23:06:02,701 - INFO - Fist click executed
+2025-11-26 23:06:09,829 - INFO - Right click executed
+2025-11-26 23:06:10,661 - INFO - Right click executed
+2025-11-26 23:06:14,096 - INFO - Fist click executed
+2025-11-26 23:06:23,554 - INFO - Fist click executed
+2025-11-26 23:06:29,058 - INFO - Fist click executed
+2025-11-26 23:06:31,291 - INFO - Fist click executed
+2025-11-26 23:06:44,020 - INFO - Fist click executed
+2025-11-26 23:06:50,150 - INFO - Right click executed
+2025-11-26 23:06:58,544 - INFO - Fist click executed
+2025-11-26 23:07:05,109 - INFO - Fist click executed
+2025-11-26 23:07:10,072 - INFO - Fist click executed
+2025-11-26 23:07:10,903 - INFO - Fist click executed
+2025-11-26 23:07:11,208 - INFO - Drag started
+2025-11-26 23:07:17,604 - INFO - Drag ended
+2025-11-26 23:07:17,716 - INFO - Fist click executed
+2025-11-26 23:07:20,271 - INFO - Fist click executed
+2025-11-26 23:07:24,100 - INFO - Fist click executed
+2025-11-26 23:07:25,029 - INFO - Right click executed
+2025-11-26 23:07:25,761 - INFO - Fist click executed
+2025-11-26 23:07:30,799 - INFO - Scroll up executed
+2025-11-26 23:07:31,496 - INFO - Drag started
+2025-11-26 23:07:32,397 - INFO - Drag ended
+2025-11-26 23:07:32,637 - INFO - Drag started
+2025-11-26 23:07:32,871 - INFO - Drag ended
+2025-11-26 23:07:33,044 - INFO - Drag started
+2025-11-26 23:07:33,268 - INFO - Drag ended
+2025-11-26 23:07:33,380 - INFO - Fist click executed
+2025-11-26 23:07:38,938 - INFO - Scroll up executed
+2025-11-26 23:07:39,755 - INFO - Scroll up executed
+2025-11-26 23:07:40,658 - INFO - Right click executed
+2025-11-26 23:07:43,891 - INFO - Scroll up executed
+2025-11-26 23:07:49,891 - INFO - Fist click executed
+2025-11-26 23:07:52,124 - INFO - Fist click executed
+2025-11-26 23:07:57,687 - INFO - Fist click executed
+2025-11-26 23:07:59,787 - INFO - Fist click executed
+2025-11-26 23:08:05,078 - INFO - Drag started
+2025-11-26 23:08:06,448 - INFO - Drag ended
+2025-11-26 23:08:43,961 - INFO - User requested quit
+2025-11-26 23:08:45,236 - INFO - Saved configuration to config.json
+2025-11-26 23:08:45,236 - INFO - Application shutdown complete
+2025-11-26 23:13:11,235 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:13:11,237 - INFO - Loaded configuration from config.json
+2025-11-26 23:13:11,293 - INFO - Loaded 6 app configurations
+2025-11-26 23:13:11,293 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:13:11,294 - INFO - Screen resolution: 1440x900
+2025-11-26 23:13:11,294 - INFO - Attempting to open camera 0...
+2025-11-26 23:13:14,855 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:13:15,865 - INFO - Camera configured: 640x480
+2025-11-26 23:13:15,866 - INFO - Help displayed
+2025-11-26 23:13:16,871 - WARNING - Failed to grab frame
+2025-11-26 23:13:43,523 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:13:44,392 - INFO - Selected app number 2
+2025-11-26 23:13:52,654 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:13:55,220 - INFO - Selected app number 2
+2025-11-26 23:14:11,513 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:14:26,873 - INFO - Selected app number 2
+2025-11-26 23:14:38,267 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:14:38,599 - INFO - Selected app number 2
+2025-11-26 23:15:53,672 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:16:01,036 - INFO - Selected app number 2
+2025-11-26 23:17:49,169 - INFO - User requested quit
+2025-11-26 23:17:50,840 - INFO - Saved configuration to config.json
+2025-11-26 23:17:50,841 - INFO - Application shutdown complete
+2025-11-26 23:34:34,149 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:34:35,705 - INFO - Loaded configuration from config.json
+2025-11-26 23:34:36,647 - INFO - Loaded 6 app configurations
+2025-11-26 23:34:36,647 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:34:36,647 - INFO - Screen resolution: 1440x900
+2025-11-26 23:34:36,647 - INFO - Attempting to open camera 0...
+2025-11-26 23:34:38,048 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:34:39,058 - INFO - Camera configured: 640x480
+2025-11-26 23:34:39,058 - INFO - Help displayed
+2025-11-26 23:34:40,063 - WARNING - Failed to grab frame
+2025-11-26 23:35:06,341 - INFO - Drag started
+2025-11-26 23:35:08,304 - INFO - Drag ended
+2025-11-26 23:35:12,102 - INFO - Fist click executed
+2025-11-26 23:35:12,531 - INFO - Drag started
+2025-11-26 23:35:13,101 - INFO - Drag ended
+2025-11-26 23:35:22,622 - INFO - User requested quit
+2025-11-26 23:35:22,721 - INFO - Saved configuration to config.json
+2025-11-26 23:35:22,721 - INFO - Application shutdown complete
+2025-11-26 23:37:22,035 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:37:22,037 - INFO - Loaded configuration from config.json
+2025-11-26 23:37:22,078 - INFO - Loaded 6 app configurations
+2025-11-26 23:37:22,078 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:37:22,078 - INFO - Screen resolution: 1440x900
+2025-11-26 23:37:22,078 - INFO - Attempting to open camera 0...
+2025-11-26 23:37:23,398 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:37:23,499 - INFO - Camera configured: 640x480
+2025-11-26 23:37:23,499 - INFO - Help displayed
+2025-11-26 23:37:32,076 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:37:33,475 - INFO - Selected app number 2
+2025-11-26 23:37:38,175 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:37:38,641 - INFO - Selected app number 2
+2025-11-26 23:38:03,030 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:38:05,162 - INFO - Selected app number 1
+2025-11-26 23:38:19,704 - INFO - Fist click executed
+2025-11-26 23:38:20,535 - INFO - Fist click executed
+2025-11-26 23:38:21,337 - INFO - Fist click executed
+2025-11-26 23:38:22,169 - INFO - Fist click executed
+2025-11-26 23:38:23,104 - INFO - Right click executed
+2025-11-26 23:38:23,802 - INFO - Drag started
+2025-11-26 23:38:24,303 - INFO - Drag ended
+2025-11-26 23:38:24,515 - INFO - Right click executed
+2025-11-26 23:39:06,033 - INFO - Fist click executed
+2025-11-26 23:39:30,704 - INFO - Help displayed
+2025-11-26 23:39:32,531 - INFO - Help displayed
+2025-11-26 23:39:33,664 - INFO - Help displayed
+2025-11-26 23:39:34,929 - INFO - User requested quit
+2025-11-26 23:39:35,036 - INFO - Saved configuration to config.json
+2025-11-26 23:39:35,036 - INFO - Application shutdown complete
+2025-11-26 23:40:06,458 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:40:08,117 - INFO - Loaded configuration from config.json
+2025-11-26 23:40:08,184 - CRITICAL - Fatal error: 'AppLauncher' object has no attribute '_load_apps'
+Traceback (most recent call last):
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 1020, in main
+    controller = GestureController()
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 890, in __init__
+    self.app_launcher = AppLauncher()
+                        ^^^^^^^^^^^^^
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 541, in __init__
+    self.apps = self._load_apps()
+                ^^^^^^^^^^^^^^^
+AttributeError: 'AppLauncher' object has no attribute '_load_apps'
+2025-11-26 23:44:19,859 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:44:19,859 - INFO - Loaded configuration from config.json
+2025-11-26 23:44:21,133 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-26 23:44:21,133 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:44:21,134 - INFO - Screen resolution: 1440x900
+2025-11-26 23:44:21,134 - INFO - Attempting to open camera 0...
+2025-11-26 23:44:22,485 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:44:23,495 - INFO - Camera configured: 640x480
+2025-11-26 23:44:23,495 - INFO - Help displayed
+2025-11-26 23:44:24,500 - WARNING - Failed to grab frame
+2025-11-26 23:44:48,939 - INFO - Scroll up executed
+2025-11-26 23:44:49,769 - INFO - Scroll up executed
+2025-11-26 23:44:50,602 - INFO - Scroll up executed
+2025-11-26 23:44:51,402 - INFO - Scroll down executed
+2025-11-26 23:44:52,068 - INFO - Drag started
+2025-11-26 23:44:54,107 - INFO - Drag ended
+2025-11-26 23:44:54,321 - INFO - Right click executed
+2025-11-26 23:44:55,134 - INFO - Right click executed
+2025-11-26 23:44:55,868 - INFO - Fist click executed
+2025-11-26 23:44:56,700 - INFO - Fist click executed
+2025-11-26 23:45:42,980 - INFO - Drag started
+2025-11-26 23:45:47,481 - INFO - Drag ended
+2025-11-26 23:46:37,814 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:46:39,945 - INFO - Selected app number 1
+2025-11-26 23:46:39,960 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-26 23:46:44,140 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:46:47,644 - INFO - Selected app number 2
+2025-11-26 23:46:47,659 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:46:48,723 - INFO - Fist click executed
+2025-11-26 23:47:01,536 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:47:01,702 - INFO - Selected app number 2
+2025-11-26 23:47:01,714 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:47:17,442 - INFO - Fist click executed
+2025-11-26 23:47:21,545 - INFO - Scroll up executed
+2025-11-26 23:47:22,375 - INFO - Scroll up executed
+2025-11-26 23:47:46,918 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:47:50,648 - INFO - Selected app number 2
+2025-11-26 23:47:50,659 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:47:57,793 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:47:57,857 - INFO - Selected app number 2
+2025-11-26 23:47:57,877 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:48:30,201 - INFO - App launcher mode ACTIVATED
+2025-11-26 23:48:30,467 - INFO - Selected app number 2
+2025-11-26 23:48:30,480 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:48:39,945 - INFO - User requested quit
+2025-11-26 23:48:42,210 - INFO - Saved configuration to config.json
+2025-11-26 23:48:42,211 - INFO - Application shutdown complete
+2025-11-26 23:56:58,080 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-26 23:56:59,688 - INFO - Loaded configuration from config.json
+2025-11-26 23:57:00,587 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-26 23:57:00,587 - INFO - AppLauncher initialized for Darwin
+2025-11-26 23:57:00,588 - INFO - Screen resolution: 1440x900
+2025-11-26 23:57:00,588 - INFO - Attempting to open camera 0...
+2025-11-26 23:57:01,991 - INFO - ✓ Camera 0 initialized successfully
+2025-11-26 23:57:03,000 - INFO - Camera configured: 640x480
+2025-11-26 23:57:03,000 - INFO - Help displayed
+2025-11-26 23:57:04,002 - WARNING - Failed to grab frame
+2025-11-26 23:57:05,006 - WARNING - Failed to grab frame
+2025-11-26 23:57:41,026 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-26 23:57:41,026 - INFO - Selected app number 2
+2025-11-26 23:57:41,036 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:57:54,355 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-26 23:57:54,355 - INFO - Selected app number 2
+2025-11-26 23:57:54,364 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:57:54,998 - INFO - Scroll up executed
+2025-11-26 23:57:55,798 - INFO - Scroll up executed
+2025-11-26 23:57:56,630 - INFO - Scroll up executed
+2025-11-26 23:57:57,431 - INFO - Scroll up executed
+2025-11-26 23:57:58,265 - INFO - Scroll down executed
+2025-11-26 23:57:59,096 - INFO - Scroll down executed
+2025-11-26 23:57:59,929 - INFO - Scroll down executed
+2025-11-26 23:58:17,791 - INFO - Drag started
+2025-11-26 23:58:18,164 - INFO - Drag ended
+2025-11-26 23:58:18,465 - INFO - Drag started
+2025-11-26 23:58:19,360 - INFO - Drag ended
+2025-11-26 23:58:36,402 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-26 23:58:36,402 - INFO - Selected app number 2
+2025-11-26 23:58:36,414 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-26 23:59:30,194 - INFO - Drag started
+2025-11-26 23:59:32,461 - INFO - Drag ended
+2025-11-26 23:59:32,573 - INFO - Fist click executed
+2025-11-27 00:02:36,618 - INFO - Drag started
+2025-11-27 00:02:36,797 - INFO - Drag ended
+2025-11-27 00:02:38,050 - INFO - Left click executed
+2025-11-27 00:02:41,820 - INFO - Fist click executed
+2025-11-27 00:02:43,216 - INFO - User requested quit
+2025-11-27 00:02:44,885 - INFO - Saved configuration to config.json
+2025-11-27 00:02:44,885 - INFO - Application shutdown complete
+2025-11-27 00:03:04,983 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:03:04,983 - INFO - Loaded configuration from config.json
+2025-11-27 00:03:05,857 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:03:05,858 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:03:05,858 - INFO - Screen resolution: 1440x900
+2025-11-27 00:03:05,859 - INFO - Attempting to open camera 0...
+2025-11-27 00:03:07,230 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:03:08,240 - INFO - Camera configured: 640x480
+2025-11-27 00:03:08,240 - INFO - Help displayed
+2025-11-27 00:03:09,245 - WARNING - Failed to grab frame
+2025-11-27 00:03:17,514 - INFO - Fist click executed
+2025-11-27 00:03:18,913 - INFO - Fist click executed
+2025-11-27 00:03:19,745 - INFO - Fist click executed
+2025-11-27 00:03:20,779 - INFO - Fist click executed
+2025-11-27 00:03:31,618 - INFO - Scroll up executed
+2025-11-27 00:03:32,445 - INFO - Scroll up executed
+2025-11-27 00:03:33,278 - INFO - Scroll down executed
+2025-11-27 00:03:33,585 - INFO - Drag started
+2025-11-27 00:03:34,749 - INFO - Drag ended
+2025-11-27 00:03:38,380 - INFO - Fist click executed
+2025-11-27 00:03:39,614 - INFO - Fist click executed
+2025-11-27 00:03:51,456 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:03:51,456 - INFO - Selected app number 2
+2025-11-27 00:03:51,457 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:03:53,489 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:04:00,355 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:04:00,355 - INFO - Selected app number 2
+2025-11-27 00:04:00,355 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:04:02,387 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:04:23,946 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:04:23,946 - INFO - Selected app number 2
+2025-11-27 00:04:23,946 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:04:24,390 - INFO - Scroll up executed
+2025-11-27 00:04:25,223 - INFO - Scroll up executed
+2025-11-27 00:04:25,977 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:04:41,137 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:04:41,137 - INFO - Selected app number 2
+2025-11-27 00:04:41,137 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:04:41,782 - INFO - Scroll up executed
+2025-11-27 00:04:48,186 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:05:00,044 - INFO - Left click executed
+2025-11-27 00:05:00,875 - INFO - Left click executed
+2025-11-27 00:05:04,780 - INFO - Left click executed
+2025-11-27 00:05:08,072 - INFO - Fist click executed
+2025-11-27 00:05:14,408 - INFO - Left click executed
+2025-11-27 00:05:15,235 - INFO - Left click executed
+2025-11-27 00:05:16,067 - INFO - Left click executed
+2025-11-27 00:05:17,734 - INFO - Left click executed
+2025-11-27 00:05:18,566 - INFO - Left click executed
+2025-11-27 00:05:19,367 - INFO - Left click executed
+2025-11-27 00:05:20,199 - INFO - Left click executed
+2025-11-27 00:05:21,104 - INFO - Fist click executed
+2025-11-27 00:05:24,871 - INFO - Left click executed
+2025-11-27 00:06:42,886 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:06:42,887 - INFO - Selected app number 2
+2025-11-27 00:06:42,887 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:06:44,432 - INFO - Left click executed
+2025-11-27 00:06:44,919 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:06:46,064 - INFO - Fist click executed
+2025-11-27 00:06:47,730 - INFO - Left click executed
+2025-11-27 00:06:49,363 - INFO - Left click executed
+2025-11-27 00:07:04,979 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:07:04,980 - INFO - Selected app number 2
+2025-11-27 00:07:04,980 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:07:07,011 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:07:08,478 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:07:08,478 - INFO - Selected app number 2
+2025-11-27 00:07:08,478 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:07:09,091 - INFO - Left click executed
+2025-11-27 00:07:09,922 - INFO - Left click executed
+2025-11-27 00:07:10,510 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:07:10,723 - INFO - Left click executed
+2025-11-27 00:07:14,020 - INFO - Fist click executed
+2025-11-27 00:07:20,637 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:07:20,637 - INFO - Selected app number 5
+2025-11-27 00:07:20,637 - INFO - Pending launch set for notepad (#5); awaiting confirmation
+2025-11-27 00:07:21,449 - INFO - Left click executed
+2025-11-27 00:07:22,670 - INFO - Pending app 5 timed out (cleared)
+2025-11-27 00:07:23,217 - INFO - Right click executed
+2025-11-27 00:07:23,915 - INFO - Fist click executed
+2025-11-27 00:07:29,763 - INFO - Fist click executed
+2025-11-27 00:07:30,578 - INFO - Fist click executed
+2025-11-27 00:07:31,823 - INFO - Fist click executed
+2025-11-27 00:10:17,047 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:10:19,679 - INFO - Loaded configuration from config.json
+2025-11-27 00:10:21,574 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:10:21,574 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:10:21,575 - INFO - Screen resolution: 1440x900
+2025-11-27 00:10:21,575 - INFO - Attempting to open camera 0...
+2025-11-27 00:10:22,937 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:10:23,947 - INFO - Camera configured: 640x480
+2025-11-27 00:10:23,947 - INFO - Help displayed
+2025-11-27 00:10:24,952 - WARNING - Failed to grab frame
+2025-11-27 00:10:30,156 - INFO - Manual app mode activated
+2025-11-27 00:10:31,360 - INFO - Selected app number 2
+2025-11-27 00:10:31,360 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:10:32,214 - INFO - Manual app mode activated
+2025-11-27 00:10:32,246 - INFO - Selected app number 2
+2025-11-27 00:10:32,847 - INFO - Manual app mode activated
+2025-11-27 00:10:32,879 - INFO - Selected app number 2
+2025-11-27 00:10:33,347 - INFO - Manual app mode activated
+2025-11-27 00:10:33,378 - INFO - Selected app number 2
+2025-11-27 00:10:33,378 - INFO - Pending app 2 timed out
+2025-11-27 00:10:33,378 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:10:33,880 - INFO - Manual app mode activated
+2025-11-27 00:10:33,911 - INFO - Selected app number 2
+2025-11-27 00:10:34,327 - INFO - Manual app mode activated
+2025-11-27 00:10:34,813 - INFO - Manual app mode deactivated
+2025-11-27 00:10:34,880 - INFO - Manual app mode activated
+2025-11-27 00:10:34,980 - INFO - Manual app mode deactivated
+2025-11-27 00:10:35,046 - INFO - Manual app mode activated
+2025-11-27 00:10:35,111 - INFO - Selected app number 2
+2025-11-27 00:10:35,146 - INFO - Manual app mode activated
+2025-11-27 00:10:35,213 - INFO - Manual app mode deactivated
+2025-11-27 00:10:35,313 - INFO - Manual app mode activated
+2025-11-27 00:10:35,344 - INFO - Selected app number 2
+2025-11-27 00:10:35,380 - INFO - Manual app mode activated
+2025-11-27 00:10:35,411 - INFO - Selected app number 2
+2025-11-27 00:10:35,411 - INFO - Pending app 2 timed out
+2025-11-27 00:10:35,411 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:10:35,479 - INFO - Manual app mode activated
+2025-11-27 00:10:35,511 - INFO - Selected app number 2
+2025-11-27 00:10:38,216 - INFO - Manual app mode activated
+2025-11-27 00:10:38,716 - INFO - Manual app mode deactivated
+2025-11-27 00:10:38,784 - INFO - Manual app mode activated
+2025-11-27 00:10:38,882 - INFO - Manual app mode deactivated
+2025-11-27 00:10:38,952 - INFO - Manual app mode activated
+2025-11-27 00:10:39,050 - INFO - Manual app mode deactivated
+2025-11-27 00:10:39,118 - INFO - Manual app mode activated
+2025-11-27 00:10:39,726 - INFO - Selected app number 1
+2025-11-27 00:10:39,726 - INFO - Pending app 2 timed out
+2025-11-27 00:10:39,726 - INFO - Pending launch set for spotify (#1); awaiting confirmation
+2025-11-27 00:10:40,216 - INFO - Manual app mode activated
+2025-11-27 00:10:40,245 - INFO - Selected app number 5
+2025-11-27 00:10:40,245 - INFO - Pending launch replaced with notepad (#5); awaiting confirmation
+2025-11-27 00:10:40,715 - INFO - Manual app mode activated
+2025-11-27 00:10:40,746 - INFO - Selected app number 5
+2025-11-27 00:10:41,013 - INFO - Manual app mode activated
+2025-11-27 00:10:41,047 - INFO - Selected app number 5
+2025-11-27 00:10:41,748 - INFO - Manual app mode activated
+2025-11-27 00:10:41,778 - INFO - Selected app number 5
+2025-11-27 00:10:41,947 - INFO - Manual app mode activated
+2025-11-27 00:10:41,979 - INFO - Selected app number 2
+2025-11-27 00:10:41,979 - INFO - Pending launch replaced with chrome (#2); awaiting confirmation
+2025-11-27 00:10:42,115 - INFO - Manual app mode activated
+2025-11-27 00:10:42,146 - INFO - Selected app number 2
+2025-11-27 00:10:42,314 - INFO - Manual app mode activated
+2025-11-27 00:10:42,346 - INFO - Selected app number 2
+2025-11-27 00:10:43,448 - INFO - Manual app mode activated
+2025-11-27 00:10:43,779 - INFO - Selected app number 2
+2025-11-27 00:10:43,979 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:10:44,214 - INFO - Manual app mode activated
+2025-11-27 00:10:44,245 - INFO - Selected app number 2
+2025-11-27 00:10:44,246 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:10:44,713 - INFO - Manual app mode activated
+2025-11-27 00:10:44,745 - INFO - Selected app number 2
+2025-11-27 00:10:45,213 - INFO - Manual app mode activated
+2025-11-27 00:10:45,245 - INFO - Selected app number 2
+2025-11-27 00:10:45,745 - INFO - Fist click executed
+2025-11-27 00:10:46,278 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:10:46,557 - INFO - Fist click executed
+2025-11-27 00:10:47,357 - INFO - Fist click executed
+2025-11-27 00:10:52,108 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:10:52,108 - INFO - Selected app number 2
+2025-11-27 00:10:52,108 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:10:52,624 - INFO - Fist click executed
+2025-11-27 00:10:53,453 - INFO - Fist click executed
+2025-11-27 00:10:54,141 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:10:54,253 - INFO - Fist click executed
+2025-11-27 00:10:55,084 - INFO - Fist click executed
+2025-11-27 00:10:55,885 - INFO - Fist click executed
+2025-11-27 00:11:02,181 - INFO - Fist click executed
+2025-11-27 00:11:03,220 - INFO - Fist click executed
+2025-11-27 00:11:07,134 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:11:07,134 - INFO - Selected app number 1
+2025-11-27 00:11:07,135 - INFO - Pending launch set for spotify (#1); awaiting confirmation
+2025-11-27 00:11:09,167 - INFO - Pending app 1 timed out (cleared)
+2025-11-27 00:15:16,433 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:15:17,491 - INFO - Loaded configuration from config.json
+2025-11-27 00:15:18,157 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:15:18,157 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:15:18,157 - INFO - Screen resolution: 1440x900
+2025-11-27 00:15:18,157 - INFO - Attempting to open camera 0...
+2025-11-27 00:15:19,472 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:15:19,574 - INFO - Camera configured: 640x480
+2025-11-27 00:15:19,575 - INFO - Help displayed
+2025-11-27 00:15:24,900 - INFO - Right click (pinch) executed
+2025-11-27 00:15:25,732 - INFO - Right click (pinch) executed
+2025-11-27 00:15:26,564 - INFO - Right click (pinch) executed
+2025-11-27 00:15:28,130 - INFO - Fist click executed
+2025-11-27 00:15:28,962 - INFO - Fist click executed
+2025-11-27 00:15:29,795 - INFO - Fist click executed
+2025-11-27 00:15:31,428 - INFO - Fist click executed
+2025-11-27 00:15:32,228 - INFO - Fist click executed
+2025-11-27 00:15:33,060 - INFO - Fist click executed
+2025-11-27 00:15:33,861 - INFO - Fist click executed
+2025-11-27 00:15:34,694 - INFO - Fist click executed
+2025-11-27 00:15:44,159 - INFO - Right click (pinch) executed
+2025-11-27 00:15:44,992 - INFO - Right click (pinch) executed
+2025-11-27 00:15:45,792 - INFO - Right click (pinch) executed
+2025-11-27 00:15:46,625 - INFO - Right click (pinch) executed
+2025-11-27 00:15:47,458 - INFO - Right click (pinch) executed
+2025-11-27 00:15:48,291 - INFO - Right click (pinch) executed
+2025-11-27 00:15:49,923 - INFO - Right click (pinch) executed
+2025-11-27 00:15:50,723 - INFO - Right click (pinch) executed
+2025-11-27 00:15:51,556 - INFO - Right click (pinch) executed
+2025-11-27 00:15:54,660 - INFO - Right click (pinch) executed
+2025-11-27 00:16:10,980 - INFO - Right click (pinch) executed
+2025-11-27 00:16:11,809 - INFO - Right click (pinch) executed
+2025-11-27 00:16:31,510 - INFO - Fist click executed
+2025-11-27 00:16:37,642 - INFO - Fist click executed
+2025-11-27 00:16:38,469 - INFO - Fist click executed
+2025-11-27 00:16:41,317 - INFO - Fist click executed
+2025-11-27 00:16:50,483 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:16:50,950 - INFO - Selected app number 2
+2025-11-27 00:16:50,950 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:16:52,982 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:16:55,681 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:16:55,714 - INFO - Selected app number 2
+2025-11-27 00:16:55,714 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:16:57,747 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:00,479 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:01,746 - INFO - Selected app number 2
+2025-11-27 00:17:01,746 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:03,778 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:09,075 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:09,375 - INFO - Selected app number 2
+2025-11-27 00:17:09,375 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:09,555 - INFO - Scroll up executed
+2025-11-27 00:17:10,387 - INFO - Scroll up executed
+2025-11-27 00:17:11,408 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:13,873 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:13,940 - INFO - Selected app number 2
+2025-11-27 00:17:13,940 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:15,972 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:18,271 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:18,305 - INFO - Selected app number 2
+2025-11-27 00:17:18,305 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:20,338 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:27,101 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:27,168 - INFO - Selected app number 2
+2025-11-27 00:17:27,168 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:29,200 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:35,398 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:37,664 - INFO - Selected app number 2
+2025-11-27 00:17:37,664 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:17:39,696 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:17:47,362 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:17:47,560 - INFO - Selected app number 5
+2025-11-27 00:17:47,560 - INFO - Pending launch set for notepad (#5); awaiting confirmation
+2025-11-27 00:18:21,623 - INFO - User requested quit
+2025-11-27 00:18:21,737 - INFO - Saved configuration to config.json
+2025-11-27 00:18:21,737 - INFO - Application shutdown complete
+2025-11-27 00:23:06,639 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:23:08,124 - INFO - Loaded configuration from config.json
+2025-11-27 00:23:09,179 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:23:09,180 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:23:09,180 - INFO - Screen resolution: 1440x900
+2025-11-27 00:23:09,180 - INFO - Attempting to open camera 0...
+2025-11-27 00:23:12,908 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:23:13,918 - INFO - Camera configured: 640x480
+2025-11-27 00:23:13,919 - INFO - Help displayed
+2025-11-27 00:23:14,924 - WARNING - Failed to grab frame
+2025-11-27 00:23:28,972 - INFO - Right click executed
+2025-11-27 00:23:29,765 - INFO - Right click executed
+2025-11-27 00:23:30,565 - INFO - Right click executed
+2025-11-27 00:23:31,397 - INFO - Right click executed
+2025-11-27 00:23:32,230 - INFO - Right click executed
+2025-11-27 00:23:33,034 - INFO - Right click executed
+2025-11-27 00:23:38,927 - INFO - Right click executed
+2025-11-27 00:23:41,398 - INFO - Right click executed
+2025-11-27 00:23:45,827 - INFO - Right click executed
+2025-11-27 00:23:49,088 - INFO - Right click executed
+2025-11-27 00:23:50,421 - INFO - Fist click executed
+2025-11-27 00:23:55,257 - INFO - Fist click executed
+2025-11-27 00:24:05,388 - INFO - Fist click executed
+2025-11-27 00:24:14,118 - INFO - Fist click executed
+2025-11-27 00:24:17,617 - INFO - Fist click executed
+2025-11-27 00:24:18,449 - INFO - Fist click executed
+2025-11-27 00:24:22,681 - INFO - Fist click executed
+2025-11-27 00:24:23,508 - INFO - Fist click executed
+2025-11-27 00:24:24,346 - INFO - Fist click executed
+2025-11-27 00:24:25,246 - INFO - Fist click executed
+2025-11-27 00:24:26,074 - INFO - Fist click executed
+2025-11-27 00:24:26,907 - INFO - Fist click executed
+2025-11-27 00:24:27,740 - INFO - Fist click executed
+2025-11-27 00:24:28,573 - INFO - Fist click executed
+2025-11-27 00:24:29,406 - INFO - Fist click executed
+2025-11-27 00:24:38,191 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:24:39,525 - INFO - Selected app number 2
+2025-11-27 00:24:39,525 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:24:41,557 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:24:46,288 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:24:46,388 - INFO - Selected app number 2
+2025-11-27 00:24:46,388 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:24:48,420 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:24:53,351 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:24:55,384 - INFO - App mode auto-expired
+2025-11-27 00:24:55,384 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:24:56,283 - INFO - Selected app number 2
+2025-11-27 00:24:56,283 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:24:58,316 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:24:59,649 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:24:59,681 - INFO - Selected app number 2
+2025-11-27 00:24:59,681 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:25:02,561 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:25:15,339 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:25:17,342 - INFO - App mode auto-expired
+2025-11-27 00:25:17,342 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:25:19,274 - INFO - Selected app number 2
+2025-11-27 00:25:19,274 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:25:21,275 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:25:25,406 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:25:25,539 - INFO - Selected app number 2
+2025-11-27 00:25:25,539 - INFO - Pending launch set for chrome (#2); awaiting confirmation
+2025-11-27 00:25:27,572 - INFO - Pending app 2 timed out (cleared)
+2025-11-27 00:26:20,294 - INFO - Drag started
+2025-11-27 00:26:20,670 - INFO - Drag ended
+2025-11-27 00:26:22,894 - INFO - Drag started
+2025-11-27 00:26:26,812 - INFO - User requested quit
+2025-11-27 00:26:27,031 - INFO - Saved configuration to config.json
+2025-11-27 00:26:27,032 - INFO - Application shutdown complete
+2025-11-27 00:37:04,612 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:37:06,988 - INFO - Loaded configuration from config.json
+2025-11-27 00:37:07,715 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:37:07,716 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:37:07,716 - INFO - Screen resolution: 1440x900
+2025-11-27 00:37:07,716 - INFO - Attempting to open camera 0...
+2025-11-27 00:37:09,119 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:37:10,124 - INFO - Camera configured: 640x480
+2025-11-27 00:37:10,125 - INFO - Help displayed
+2025-11-27 00:37:11,130 - WARNING - Failed to grab frame
+2025-11-27 00:37:17,529 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:37:18,595 - INFO - Selected app number 2
+2025-11-27 00:37:18,602 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:37:18,602 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:37:22,879 - INFO - Fist click executed
+2025-11-27 00:37:33,727 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:37:34,160 - INFO - Selected app number 2
+2025-11-27 00:37:34,169 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:37:34,169 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:37:41,157 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:37:41,557 - INFO - Selected app number 2
+2025-11-27 00:37:41,567 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:37:41,567 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:37:49,354 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:37:49,785 - INFO - Selected app number 5
+2025-11-27 00:37:49,796 - INFO - Successfully launched notepad with command: open -a TextEdit
+2025-11-27 00:37:49,796 - INFO - Launched app notepad via gesture (#5)
+2025-11-27 00:37:57,244 - INFO - Fist click executed
+2025-11-27 00:37:58,861 - INFO - Fist click executed
+2025-11-27 00:38:02,146 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:38:02,180 - INFO - Selected app number 1
+2025-11-27 00:38:02,187 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:38:02,187 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:38:05,097 - INFO - Fist click executed
+2025-11-27 00:38:13,460 - INFO - Fist click executed
+2025-11-27 00:38:16,598 - INFO - Right click executed
+2025-11-27 00:38:17,423 - INFO - Right click executed
+2025-11-27 00:38:18,255 - INFO - Right click executed
+2025-11-27 00:38:19,088 - INFO - Right click executed
+2025-11-27 00:38:20,652 - INFO - Fist click executed
+2025-11-27 00:38:21,487 - INFO - Fist click executed
+2025-11-27 00:38:22,317 - INFO - Fist click executed
+2025-11-27 00:38:29,687 - INFO - Fist click executed
+2025-11-27 00:38:38,219 - INFO - Fist click executed
+2025-11-27 00:38:39,917 - INFO - Fist click executed
+2025-11-27 00:38:40,949 - INFO - Fist click executed
+2025-11-27 00:38:41,981 - INFO - Fist click executed
+2025-11-27 00:38:42,814 - INFO - Fist click executed
+2025-11-27 00:38:47,041 - INFO - Drag started
+2025-11-27 00:38:47,350 - INFO - Drag ended
+2025-11-27 00:38:47,652 - INFO - Drag started
+2025-11-27 00:38:48,747 - INFO - Drag ended
+2025-11-27 00:38:50,407 - INFO - Drag started
+2025-11-27 00:38:50,911 - INFO - Drag ended
+2025-11-27 00:38:52,007 - INFO - Drag started
+2025-11-27 00:38:52,380 - INFO - Drag ended
+2025-11-27 00:38:57,103 - INFO - Fist click executed
+2025-11-27 00:39:01,304 - INFO - Fist click executed
+2025-11-27 00:39:04,498 - INFO - Fist click executed
+2025-11-27 00:39:10,298 - INFO - Fist click executed
+2025-11-27 00:39:11,131 - INFO - Fist click executed
+2025-11-27 00:39:11,964 - INFO - Fist click executed
+2025-11-27 00:39:17,729 - INFO - Fist click executed
+2025-11-27 00:39:18,530 - INFO - Fist click executed
+2025-11-27 00:39:19,360 - INFO - Fist click executed
+2025-11-27 00:39:22,628 - INFO - Fist click executed
+2025-11-27 00:39:27,107 - INFO - Fist click executed
+2025-11-27 00:39:29,660 - INFO - Fist click executed
+2025-11-27 00:39:33,995 - INFO - Fist click executed
+2025-11-27 00:39:37,390 - INFO - Fist click executed
+2025-11-27 00:39:43,654 - INFO - Fist click executed
+2025-11-27 00:39:49,385 - INFO - Fist click executed
+2025-11-27 00:39:51,620 - INFO - Fist click executed
+2025-11-27 00:39:55,183 - INFO - Fist click executed
+2025-11-27 00:39:56,016 - INFO - Fist click executed
+2025-11-27 00:39:56,849 - INFO - Fist click executed
+2025-11-27 00:39:57,682 - INFO - Fist click executed
+2025-11-27 00:39:58,514 - INFO - Fist click executed
+2025-11-27 00:40:00,180 - INFO - Fist click executed
+2025-11-27 00:40:06,244 - INFO - Fist click executed
+2025-11-27 00:40:07,077 - INFO - Fist click executed
+2025-11-27 00:40:07,910 - INFO - Fist click executed
+2025-11-27 00:40:09,576 - INFO - Fist click executed
+2025-11-27 00:40:12,447 - INFO - Fist click executed
+2025-11-27 00:40:15,907 - INFO - Fist click executed
+2025-11-27 00:40:16,905 - INFO - Drag started
+2025-11-27 00:40:21,005 - INFO - Drag ended
+2025-11-27 00:40:30,432 - INFO - Fist click executed
+2025-11-27 00:40:36,966 - INFO - Fist click executed
+2025-11-27 00:40:40,802 - INFO - Fist click executed
+2025-11-27 00:40:44,100 - INFO - Fist click executed
+2025-11-27 00:40:51,096 - INFO - Fist click executed
+2025-11-27 00:40:51,925 - INFO - Fist click executed
+2025-11-27 00:40:52,763 - INFO - Fist click executed
+2025-11-27 00:40:56,390 - INFO - Fist click executed
+2025-11-27 00:41:05,421 - INFO - Fist click executed
+2025-11-27 00:41:07,053 - INFO - Fist click executed
+2025-11-27 00:41:09,624 - INFO - Right click (pinch) executed
+2025-11-27 00:41:18,714 - INFO - Fist click executed
+2025-11-27 00:41:38,388 - INFO - Right click (pinch) executed
+2025-11-27 00:41:41,639 - INFO - Right click (pinch) executed
+2025-11-27 00:41:57,166 - INFO - Scroll up executed
+2025-11-27 00:42:10,428 - INFO - Fist click executed
+2025-11-27 00:42:26,473 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:42:26,610 - INFO - Selected app number 2
+2025-11-27 00:42:26,622 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:42:26,623 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:42:26,854 - INFO - Scroll up executed
+2025-11-27 00:42:27,686 - INFO - Fist click executed
+2025-11-27 00:42:33,167 - INFO - Fist click executed
+2025-11-27 00:42:40,470 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:42:40,703 - INFO - Selected app number 2
+2025-11-27 00:42:40,713 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:42:40,714 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:42:44,802 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:42:45,035 - INFO - Selected app number 2
+2025-11-27 00:42:45,041 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:42:45,041 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:42:53,065 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:42:53,230 - INFO - Selected app number 1
+2025-11-27 00:42:53,241 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:42:53,241 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:43:03,188 - INFO - Right click (pinch) executed
+2025-11-27 00:43:07,291 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:43:07,359 - INFO - Selected app number 2
+2025-11-27 00:43:07,367 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:43:07,368 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:43:13,824 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:43:14,889 - INFO - Selected app number 2
+2025-11-27 00:43:14,904 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:43:14,904 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:43:15,168 - INFO - Scroll up executed
+2025-11-27 00:43:15,999 - INFO - Fist click executed
+2025-11-27 00:43:17,049 - INFO - Fist click executed
+2025-11-27 00:43:19,539 - INFO - Scroll down executed
+2025-11-27 00:43:20,366 - INFO - Scroll down executed
+2025-11-27 00:43:21,168 - INFO - Scroll up executed
+2025-11-27 00:43:21,997 - INFO - Scroll up executed
+2025-11-27 00:43:22,830 - INFO - Scroll up executed
+2025-11-27 00:43:23,630 - INFO - Scroll up executed
+2025-11-27 00:43:24,464 - INFO - Scroll up executed
+2025-11-27 00:43:25,296 - INFO - Scroll up executed
+2025-11-27 00:43:26,129 - INFO - Scroll down executed
+2025-11-27 00:43:26,962 - INFO - Scroll down executed
+2025-11-27 00:43:27,795 - INFO - Scroll down executed
+2025-11-27 00:43:28,596 - INFO - Scroll down executed
+2025-11-27 00:43:29,427 - INFO - Scroll down executed
+2025-11-27 00:43:30,228 - INFO - Scroll up executed
+2025-11-27 00:43:31,060 - INFO - Scroll up executed
+2025-11-27 00:43:31,861 - INFO - Scroll up executed
+2025-11-27 00:43:32,694 - INFO - Scroll down executed
+2025-11-27 00:43:33,526 - INFO - Scroll down executed
+2025-11-27 00:43:34,326 - INFO - Scroll down executed
+2025-11-27 00:43:35,158 - INFO - Scroll down executed
+2025-11-27 00:43:35,993 - INFO - Scroll down executed
+2025-11-27 00:43:47,642 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:43:48,242 - INFO - Selected app number 1
+2025-11-27 00:43:48,255 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:43:48,255 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:43:52,888 - INFO - Drag started
+2025-11-27 00:43:53,149 - INFO - Drag ended
+2025-11-27 00:43:56,071 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:43:57,770 - INFO - Selected app number 2
+2025-11-27 00:43:57,779 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:43:57,780 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:43:58,050 - INFO - Scroll up executed
+2025-11-27 00:43:58,882 - INFO - Fist click executed
+2025-11-27 00:44:02,005 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:03,003 - INFO - Selected app number 2
+2025-11-27 00:44:03,020 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:44:03,020 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:44:03,214 - INFO - Scroll down executed
+2025-11-27 00:44:04,047 - INFO - Scroll down executed
+2025-11-27 00:44:04,849 - INFO - Scroll down executed
+2025-11-27 00:44:08,001 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:08,968 - INFO - Selected app number 1
+2025-11-27 00:44:08,974 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:44:08,975 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:44:09,211 - INFO - Scroll down executed
+2025-11-27 00:44:10,014 - INFO - Scroll down executed
+2025-11-27 00:44:15,898 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:15,930 - INFO - Selected app number 2
+2025-11-27 00:44:15,941 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:44:15,941 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:44:16,310 - INFO - Scroll down executed
+2025-11-27 00:44:17,143 - INFO - Scroll down executed
+2025-11-27 00:44:21,561 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:44:21,562 - INFO - Selected app number 2
+2025-11-27 00:44:21,569 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:44:21,569 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:44:27,526 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:27,726 - INFO - Selected app number 5
+2025-11-27 00:44:27,733 - INFO - Successfully launched notepad with command: open -a TextEdit
+2025-11-27 00:44:27,733 - INFO - Launched app notepad via gesture (#5)
+2025-11-27 00:44:34,886 - INFO - Fist click executed
+2025-11-27 00:44:38,090 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:38,289 - INFO - Selected app number 1
+2025-11-27 00:44:38,300 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:44:38,300 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:44:43,900 - INFO - Scroll up executed
+2025-11-27 00:44:47,852 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:48,052 - INFO - Selected app number 2
+2025-11-27 00:44:48,064 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:44:48,064 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:44:48,832 - INFO - Scroll up executed
+2025-11-27 00:44:50,543 - INFO - Scroll down executed
+2025-11-27 00:44:53,746 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:44:53,949 - INFO - Selected app number 3
+2025-11-27 00:44:53,963 - INFO - Successfully launched vscode with command: open -a 'Visual Studio Code'
+2025-11-27 00:44:53,963 - INFO - Launched app vscode via gesture (#3)
+2025-11-27 00:44:54,629 - INFO - Scroll down executed
+2025-11-27 00:45:01,576 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:45:01,875 - INFO - Selected app number 2
+2025-11-27 00:45:01,894 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:45:01,894 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:45:02,123 - INFO - Drag started
+2025-11-27 00:45:04,701 - INFO - Drag ended
+2025-11-27 00:45:07,906 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:45:08,406 - INFO - Selected app number 2
+2025-11-27 00:45:08,416 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:45:08,416 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:45:08,653 - INFO - Drag started
+2025-11-27 00:45:10,985 - INFO - Drag ended
+2025-11-27 00:45:14,074 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:45:14,108 - INFO - Selected app number 2
+2025-11-27 00:45:14,128 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:45:14,128 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:45:14,295 - INFO - Drag started
+2025-11-27 00:45:16,687 - INFO - Drag ended
+2025-11-27 00:45:19,839 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:45:20,106 - INFO - Selected app number 2
+2025-11-27 00:45:20,114 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:45:20,115 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:45:20,351 - INFO - Drag started
+2025-11-27 00:45:22,850 - INFO - Drag ended
+2025-11-27 00:45:25,635 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:45:25,768 - INFO - Selected app number 5
+2025-11-27 00:45:25,782 - INFO - Successfully launched notepad with command: open -a TextEdit
+2025-11-27 00:45:25,783 - INFO - Launched app notepad via gesture (#5)
+2025-11-27 00:45:27,048 - INFO - Fist click executed
+2025-11-27 00:45:35,624 - INFO - Fist click executed
+2025-11-27 00:46:22,312 - INFO - Fist click executed
+2025-11-27 00:46:41,173 - INFO - Drag started
+2025-11-27 00:46:41,360 - INFO - Drag ended
+2025-11-27 00:46:41,538 - INFO - Drag started
+2025-11-27 00:46:41,741 - INFO - Drag ended
+2025-11-27 00:46:45,437 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:46:45,569 - INFO - Selected app number 2
+2025-11-27 00:46:45,580 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:46:45,580 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:46:45,814 - INFO - Drag started
+2025-11-27 00:46:47,086 - INFO - Drag ended
+2025-11-27 00:46:47,199 - INFO - Fist click executed
+2025-11-27 00:46:51,767 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:46:51,800 - INFO - Selected app number 2
+2025-11-27 00:46:51,808 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:46:51,808 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:46:57,930 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:46:58,096 - INFO - Selected app number 2
+2025-11-27 00:46:58,104 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:46:58,104 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:04,494 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:04,794 - INFO - Selected app number 2
+2025-11-27 00:47:04,806 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:04,806 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:10,992 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:47:10,993 - INFO - Selected app number 2
+2025-11-27 00:47:11,008 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:11,008 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:16,357 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:16,457 - INFO - Selected app number 1
+2025-11-27 00:47:16,464 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:47:16,465 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:47:21,720 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:21,854 - INFO - Selected app number 2
+2025-11-27 00:47:21,863 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:21,863 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:22,099 - INFO - Scroll down executed
+2025-11-27 00:47:22,900 - INFO - Scroll down executed
+2025-11-27 00:47:23,731 - INFO - Fist click executed
+2025-11-27 00:47:27,186 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:27,253 - INFO - Selected app number 1
+2025-11-27 00:47:27,259 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:47:27,259 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:47:27,788 - INFO - Scroll down executed
+2025-11-27 00:47:28,596 - INFO - Fist click executed
+2025-11-27 00:47:29,678 - INFO - Fist click executed
+2025-11-27 00:47:32,584 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:47:32,584 - INFO - Selected app number 2
+2025-11-27 00:47:32,591 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:32,591 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:32,963 - INFO - Scroll down executed
+2025-11-27 00:47:37,815 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:38,081 - INFO - Selected app number 1
+2025-11-27 00:47:38,088 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:47:38,088 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:47:38,291 - INFO - Scroll down executed
+2025-11-27 00:47:39,093 - INFO - Scroll down executed
+2025-11-27 00:47:40,042 - INFO - Fist click executed
+2025-11-27 00:47:43,180 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:43,380 - INFO - Selected app number 2
+2025-11-27 00:47:43,393 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:43,394 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:44,157 - INFO - Scroll down executed
+2025-11-27 00:47:44,956 - INFO - Fist click executed
+2025-11-27 00:47:48,776 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:48,842 - INFO - Selected app number 2
+2025-11-27 00:47:48,849 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:48,849 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:49,025 - INFO - Scroll down executed
+2025-11-27 00:47:49,854 - INFO - Fist click executed
+2025-11-27 00:47:53,440 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:47:53,440 - INFO - Selected app number 2
+2025-11-27 00:47:53,446 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:47:53,446 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:47:53,923 - INFO - Scroll down executed
+2025-11-27 00:47:54,753 - INFO - Fist click executed
+2025-11-27 00:47:58,206 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:47:58,273 - INFO - Selected app number 1
+2025-11-27 00:47:58,279 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:47:58,279 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:48:00,188 - INFO - Scroll up executed
+2025-11-27 00:48:01,016 - INFO - Scroll up executed
+2025-11-27 00:48:02,119 - INFO - Drag started
+2025-11-27 00:48:02,300 - INFO - Drag ended
+2025-11-27 00:48:02,922 - INFO - Scroll up executed
+2025-11-27 00:48:03,751 - INFO - Scroll up executed
+2025-11-27 00:48:05,854 - INFO - Scroll up executed
+2025-11-27 00:48:06,681 - INFO - Scroll down executed
+2025-11-27 00:48:07,514 - INFO - Scroll down executed
+2025-11-27 00:48:08,347 - INFO - Fist click executed
+2025-11-27 00:48:09,179 - INFO - Scroll down executed
+2025-11-27 00:48:10,011 - INFO - Scroll up executed
+2025-11-27 00:48:10,845 - INFO - Scroll up executed
+2025-11-27 00:48:16,010 - INFO - Fist click executed
+2025-11-27 00:48:29,438 - INFO - Fist click executed
+2025-11-27 00:48:39,869 - INFO - Fist click executed
+2025-11-27 00:48:50,829 - INFO - Fist click executed
+2025-11-27 00:48:51,631 - INFO - Fist click executed
+2025-11-27 00:48:55,901 - INFO - Fist click executed
+2025-11-27 00:48:57,530 - INFO - Fist click executed
+2025-11-27 00:49:11,126 - INFO - Fist click executed
+2025-11-27 00:49:13,621 - INFO - Fist click executed
+2025-11-27 00:49:23,572 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:49:23,705 - INFO - Selected app number 2
+2025-11-27 00:49:23,720 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:49:23,720 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:49:30,070 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 00:49:30,071 - INFO - Selected app number 1
+2025-11-27 00:49:30,086 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:49:30,086 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:49:40,177 - INFO - Scroll up executed
+2025-11-27 00:49:43,731 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:49:43,863 - INFO - Selected app number 2
+2025-11-27 00:49:43,871 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 00:49:43,871 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 00:49:44,274 - INFO - Scroll up executed
+2025-11-27 00:49:45,178 - INFO - Fist click executed
+2025-11-27 00:49:46,088 - INFO - Fist click executed
+2025-11-27 00:49:48,994 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:49:49,160 - INFO - Selected app number 1
+2025-11-27 00:49:49,166 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:49:49,166 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:49:49,371 - INFO - Scroll down executed
+2025-11-27 00:49:50,172 - INFO - Scroll down executed
+2025-11-27 00:50:57,495 - INFO - Fist click executed
+2025-11-27 00:51:13,516 - INFO - User requested quit
+2025-11-27 00:51:14,791 - INFO - Saved configuration to config.json
+2025-11-27 00:51:14,791 - INFO - Application shutdown complete
+2025-11-27 00:51:41,672 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:51:41,673 - INFO - Loaded configuration from config.json
+2025-11-27 00:51:42,753 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:51:42,754 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:51:42,755 - INFO - Screen resolution: 1440x900
+2025-11-27 00:51:42,755 - INFO - Attempting to open camera 0...
+2025-11-27 00:51:44,091 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:51:44,193 - INFO - Camera configured: 640x480
+2025-11-27 00:51:44,194 - INFO - Help displayed
+2025-11-27 00:52:00,814 - INFO - Fist click executed
+2025-11-27 00:52:01,647 - INFO - Fist click executed
+2025-11-27 00:52:14,196 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:52:15,495 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 00:52:15,506 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:52:15,506 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:52:17,203 - INFO - Fist click executed
+2025-11-27 00:52:19,788 - INFO - Fist click executed
+2025-11-27 00:52:24,567 - INFO - Fist click executed
+2025-11-27 00:52:27,402 - INFO - Fist click executed
+2025-11-27 00:52:28,234 - INFO - Fist click executed
+2025-11-27 00:52:33,266 - INFO - Fist click executed
+2025-11-27 00:53:22,781 - INFO - Drag started
+2025-11-27 00:53:49,843 - INFO - User requested quit
+2025-11-27 00:53:50,016 - INFO - Saved configuration to config.json
+2025-11-27 00:53:50,016 - INFO - Application shutdown complete
+2025-11-27 00:53:56,300 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:53:56,300 - INFO - Loaded configuration from config.json
+2025-11-27 00:53:56,363 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:53:56,363 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:53:56,364 - INFO - Screen resolution: 1440x900
+2025-11-27 00:53:56,364 - INFO - Attempting to open camera 0...
+2025-11-27 00:53:57,692 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:53:57,795 - INFO - Camera configured: 640x480
+2025-11-27 00:53:57,795 - INFO - Help displayed
+2025-11-27 00:54:02,240 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 00:54:03,605 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 00:54:03,615 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 00:54:03,615 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 00:54:11,853 - INFO - Fist click executed
+2025-11-27 00:54:15,646 - INFO - Fist click executed
+2025-11-27 00:54:21,345 - INFO - Fist click executed
+2025-11-27 00:54:24,577 - INFO - Fist click executed
+2025-11-27 00:54:25,408 - INFO - Fist click executed
+2025-11-27 00:54:27,041 - INFO - Fist click executed
+2025-11-27 00:55:18,728 - INFO - Right click (pinch) executed
+2025-11-27 00:55:19,552 - INFO - Right click (pinch) executed
+2025-11-27 00:57:11,523 - INFO - User requested quit
+2025-11-27 00:57:13,600 - INFO - Saved configuration to config.json
+2025-11-27 00:57:13,601 - INFO - Application shutdown complete
+2025-11-27 00:59:43,808 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 00:59:43,809 - INFO - Loaded configuration from config.json
+2025-11-27 00:59:44,501 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 00:59:44,502 - INFO - AppLauncher initialized for Darwin
+2025-11-27 00:59:44,502 - INFO - Screen resolution: 1440x900
+2025-11-27 00:59:44,503 - INFO - Attempting to open camera 0...
+2025-11-27 00:59:48,264 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 00:59:49,273 - INFO - Camera configured: 640x480
+2025-11-27 00:59:49,274 - INFO - Help displayed
+2025-11-27 00:59:50,384 - WARNING - Failed to grab frame
+2025-11-27 01:01:43,809 - INFO - Fist click executed
+2025-11-27 01:01:47,213 - INFO - Fist click executed
+2025-11-27 01:01:48,041 - INFO - Fist click executed
+2025-11-27 01:01:48,953 - INFO - Fist click executed
+2025-11-27 01:01:49,772 - INFO - Fist click executed
+2025-11-27 01:01:50,722 - INFO - Right click executed
+2025-11-27 01:01:51,539 - INFO - Right click executed
+2025-11-27 01:01:52,372 - INFO - Right click executed
+2025-11-27 01:01:54,877 - INFO - Right click executed
+2025-11-27 01:01:58,576 - INFO - Right click executed
+2025-11-27 01:01:59,303 - INFO - Fist click executed
+2025-11-27 01:02:57,632 - INFO - Right click (pinch) executed
+2025-11-27 01:03:01,863 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 01:03:03,096 - INFO - Selected app number 3 (held 1 sec)
+2025-11-27 01:03:03,113 - INFO - Successfully launched vscode with command: open -a 'Visual Studio Code'
+2025-11-27 01:03:03,114 - INFO - Launched app vscode via gesture (#3)
+2025-11-27 01:03:04,107 - INFO - Scroll down executed
+2025-11-27 01:13:04,294 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 01:13:04,946 - INFO - Loaded configuration from config.json
+2025-11-27 01:13:05,675 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 01:13:05,676 - INFO - AppLauncher initialized for Darwin
+2025-11-27 01:13:05,676 - INFO - Screen resolution: 1440x900
+2025-11-27 01:13:05,676 - INFO - Attempting to open camera 0...
+2025-11-27 01:13:07,080 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 01:13:08,090 - INFO - Camera configured: 640x480
+2025-11-27 01:13:08,091 - INFO - Help displayed
+2025-11-27 01:13:09,231 - WARNING - Failed to grab frame
+2025-11-27 01:13:23,523 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 01:13:24,822 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 01:13:24,831 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 01:13:24,831 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 01:13:31,307 - INFO - Right click executed
+2025-11-27 01:13:32,035 - INFO - Fist click executed
+2025-11-27 01:13:36,296 - INFO - Fist click executed
+2025-11-27 01:13:40,961 - INFO - Fist click executed
+2025-11-27 01:13:44,726 - INFO - Fist click executed
+2025-11-27 01:13:46,426 - INFO - Fist click executed
+2025-11-27 01:13:51,189 - INFO - Fist click executed
+2025-11-27 01:13:55,395 - INFO - Scroll up executed
+2025-11-27 01:13:56,221 - INFO - Scroll up executed
+2025-11-27 01:13:57,022 - INFO - Scroll up executed
+2025-11-27 01:13:57,857 - INFO - Scroll down executed
+2025-11-27 01:13:58,687 - INFO - Scroll down executed
+2025-11-27 01:13:59,521 - INFO - Scroll down executed
+2025-11-27 01:14:00,354 - INFO - Scroll up executed
+2025-11-27 01:14:01,186 - INFO - Scroll up executed
+2025-11-27 01:14:02,020 - INFO - Scroll down executed
+2025-11-27 01:14:02,852 - INFO - Scroll down executed
+2025-11-27 01:14:03,686 - INFO - Scroll up executed
+2025-11-27 01:14:04,518 - INFO - Scroll up executed
+2025-11-27 01:14:05,318 - INFO - Scroll up executed
+2025-11-27 01:14:06,119 - INFO - Scroll up executed
+2025-11-27 01:14:09,550 - INFO - Fist click executed
+2025-11-27 01:14:11,854 - INFO - Right click executed
+2025-11-27 01:14:12,584 - INFO - Fist click executed
+2025-11-27 01:14:17,746 - INFO - Fist click executed
+2025-11-27 01:14:18,579 - INFO - Fist click executed
+2025-11-27 01:14:19,380 - INFO - Fist click executed
+2025-11-27 01:14:20,181 - INFO - Fist click executed
+2025-11-27 01:14:30,917 - INFO - User requested quit
+2025-11-27 01:14:31,094 - INFO - Saved configuration to config.json
+2025-11-27 01:14:31,094 - INFO - Application shutdown complete
+2025-11-27 12:25:28,165 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 12:25:30,147 - INFO - Loaded configuration from config.json
+2025-11-27 12:25:31,192 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 12:25:31,192 - INFO - AppLauncher initialized for Darwin
+2025-11-27 12:25:31,192 - INFO - Screen resolution: 1440x900
+2025-11-27 12:25:31,192 - INFO - Attempting to open camera 0...
+2025-11-27 12:25:34,905 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 12:25:35,915 - INFO - Camera configured: 640x480
+2025-11-27 12:25:35,916 - INFO - Help displayed
+2025-11-27 12:25:37,067 - WARNING - Failed to grab frame
+2025-11-27 12:25:38,068 - WARNING - Failed to grab frame
+2025-11-27 12:25:38,450 - INFO - Right click (pinch) executed
+2025-11-27 12:25:39,230 - INFO - Right click (pinch) executed
+2025-11-27 12:25:40,062 - INFO - Right click (pinch) executed
+2025-11-27 12:25:43,827 - INFO - Fist click executed
+2025-11-27 12:25:46,326 - INFO - Fist click executed
+2025-11-27 12:25:48,225 - INFO - Fist click executed
+2025-11-27 12:25:50,635 - INFO - Scroll up executed
+2025-11-27 12:25:51,462 - INFO - Scroll up executed
+2025-11-27 12:25:52,290 - INFO - Scroll up executed
+2025-11-27 12:25:53,091 - INFO - Scroll down executed
+2025-11-27 12:25:53,891 - INFO - Scroll down executed
+2025-11-27 12:26:07,584 - INFO - Fist click executed
+2025-11-27 12:26:08,386 - INFO - Fist click executed
+2025-11-27 12:26:11,685 - INFO - Fist click executed
+2025-11-27 12:26:12,518 - INFO - Fist click executed
+2025-11-27 12:26:13,351 - INFO - Fist click executed
+2025-11-27 12:26:15,217 - INFO - Scroll up executed
+2025-11-27 12:26:17,984 - INFO - Right click (pinch) executed
+2025-11-27 12:26:23,450 - INFO - Right click (pinch) executed
+2025-11-27 12:26:36,977 - INFO - Fist click executed
+2025-11-27 12:26:37,808 - INFO - Fist click executed
+2025-11-27 12:26:53,355 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 12:26:54,655 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 12:26:54,668 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 12:26:54,668 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 12:27:05,398 - INFO - Right click (pinch) executed
+2025-11-27 12:27:07,099 - INFO - Fist click executed
+2025-11-27 12:27:11,428 - INFO - Fist click executed
+2025-11-27 12:27:16,862 - INFO - Fist click executed
+2025-11-27 12:27:19,221 - INFO - Fist click executed
+2025-11-27 12:27:27,153 - INFO - Fist click executed
+2025-11-27 12:27:36,983 - INFO - Fist click executed
+2025-11-27 12:27:49,898 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 12:27:51,364 - INFO - Selected app number 2 (held 1 sec)
+2025-11-27 12:27:51,378 - INFO - Successfully launched chrome with command: open -a 'Google Chrome'
+2025-11-27 12:27:51,379 - INFO - Launched app chrome via gesture (#2)
+2025-11-27 12:27:52,123 - INFO - Scroll up executed
+2025-11-27 12:27:53,743 - INFO - Scroll up executed
+2025-11-27 12:27:56,177 - INFO - Scroll up executed
+2025-11-27 12:27:57,007 - INFO - Scroll up executed
+2025-11-27 12:27:57,841 - INFO - Scroll up executed
+2025-11-27 12:27:58,674 - INFO - Scroll down executed
+2025-11-27 12:27:59,506 - INFO - Scroll down executed
+2025-11-27 12:28:00,306 - INFO - Scroll down executed
+2025-11-27 12:28:01,140 - INFO - Scroll down executed
+2025-11-27 12:28:03,061 - INFO - Scroll down executed
+2025-11-27 12:28:07,193 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 12:28:08,559 - INFO - Selected app number 3 (held 1 sec)
+2025-11-27 12:28:08,570 - INFO - Successfully launched vscode with command: open -a 'Visual Studio Code'
+2025-11-27 12:28:08,570 - INFO - Launched app vscode via gesture (#3)
+2025-11-27 12:28:08,806 - INFO - Scroll down executed
+2025-11-27 12:28:15,155 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 12:28:16,587 - INFO - Selected app number 4 (held 1 sec)
+2025-11-27 12:28:16,595 - INFO - Successfully launched calculator with command: open -a Calculator
+2025-11-27 12:28:16,595 - INFO - Launched app calculator via gesture (#4)
+2025-11-27 12:28:16,801 - INFO - Drag started
+2025-11-27 12:28:18,737 - INFO - Drag ended
+2025-11-27 12:28:24,869 - INFO - Right click executed
+2025-11-27 12:28:25,597 - INFO - Fist click executed
+2025-11-27 12:28:28,136 - INFO - Right click executed
+2025-11-27 12:28:28,863 - INFO - Fist click executed
+2025-11-27 12:28:31,599 - INFO - Right click executed
+2025-11-27 12:28:32,326 - INFO - Fist click executed
+2025-11-27 12:28:34,800 - INFO - Right click executed
+2025-11-27 12:28:35,526 - INFO - Fist click executed
+2025-11-27 12:28:39,156 - INFO - Right click (pinch) executed
+2025-11-27 12:28:40,557 - INFO - Drag started
+2025-11-27 12:28:40,827 - INFO - Drag ended
+2025-11-27 12:28:41,041 - INFO - Right click (pinch) executed
+2025-11-27 12:28:41,854 - INFO - Right click (pinch) executed
+2025-11-27 12:28:42,688 - INFO - Right click (pinch) executed
+2025-11-27 12:28:50,604 - INFO - Right click (pinch) executed
+2025-11-27 12:28:59,716 - INFO - Right click executed
+2025-11-27 12:29:15,531 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 12:29:17,431 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 12:29:17,453 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 12:29:17,454 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 12:29:20,112 - INFO - Fist click executed
+2025-11-27 12:29:26,004 - INFO - Drag started
+2025-11-27 12:29:26,306 - INFO - Drag ended
+2025-11-27 12:29:26,418 - INFO - Fist click executed
+2025-11-27 12:29:26,670 - INFO - Drag started
+2025-11-27 12:29:27,048 - INFO - Drag ended
+2025-11-27 12:29:27,305 - INFO - Drag started
+2025-11-27 12:29:28,476 - INFO - Drag ended
+2025-11-27 12:29:30,305 - INFO - Right click executed
+2025-11-27 12:29:31,136 - INFO - Right click executed
+2025-11-27 12:29:31,443 - INFO - Drag started
+2025-11-27 12:29:31,621 - INFO - Drag ended
+2025-11-27 12:29:31,968 - INFO - Right click executed
+2025-11-27 12:29:32,770 - INFO - Right click executed
+2025-11-27 12:29:41,632 - INFO - Right click executed
+2025-11-27 12:29:42,465 - INFO - Right click executed
+2025-11-27 12:29:43,298 - INFO - Right click executed
+2025-11-27 12:29:44,133 - INFO - Right click executed
+2025-11-27 12:29:44,965 - INFO - Right click executed
+2025-11-27 12:29:45,798 - INFO - Right click executed
+2025-11-27 12:29:46,530 - INFO - Fist click executed
+2025-11-27 12:29:47,360 - INFO - Fist click executed
+2025-11-27 12:29:48,263 - INFO - Right click executed
+2025-11-27 12:29:48,995 - INFO - Fist click executed
+2025-11-27 12:29:49,897 - INFO - Right click executed
+2025-11-27 12:29:50,731 - INFO - Right click executed
+2025-11-27 12:29:55,560 - INFO - Right click executed
+2025-11-27 12:29:56,392 - INFO - Right click executed
+2025-11-27 12:30:09,925 - INFO - Right click executed
+2025-11-27 12:30:10,755 - INFO - Right click executed
+2025-11-27 12:30:19,883 - INFO - Fist click executed
+2025-11-27 12:30:20,784 - INFO - Right click executed
+2025-11-27 12:30:26,395 - INFO - Right click executed
+2025-11-27 12:30:28,580 - INFO - Drag started
+2025-11-27 12:30:28,903 - INFO - Drag ended
+2025-11-27 12:30:34,378 - INFO - Drag started
+2025-11-27 12:30:34,557 - INFO - Drag ended
+2025-11-27 12:30:55,884 - INFO - Fist click executed
+2025-11-27 12:30:57,650 - INFO - Right click (pinch) executed
+2025-11-27 12:32:30,932 - INFO - User requested quit
+2025-11-27 12:32:31,155 - INFO - Saved configuration to config.json
+2025-11-27 12:32:31,155 - INFO - Application shutdown complete
+2025-11-27 23:36:05,255 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-27 23:36:05,256 - INFO - Loaded configuration from config.json
+2025-11-27 23:36:06,017 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-27 23:36:06,017 - INFO - AppLauncher initialized for Darwin
+2025-11-27 23:36:06,018 - INFO - Screen resolution: 1440x900
+2025-11-27 23:36:06,018 - INFO - Attempting to open camera 0...
+2025-11-27 23:36:09,700 - INFO - ✓ Camera 0 initialized successfully
+2025-11-27 23:36:10,710 - INFO - Camera configured: 640x480
+2025-11-27 23:36:10,710 - INFO - Help displayed
+2025-11-27 23:36:11,715 - WARNING - Failed to grab frame
+2025-11-27 23:36:12,715 - WARNING - Failed to grab frame
+2025-11-27 23:36:15,929 - INFO - Drag started
+2025-11-27 23:36:16,554 - INFO - Drag ended
+2025-11-27 23:36:16,821 - INFO - Drag started
+2025-11-27 23:36:18,054 - INFO - Drag ended
+2025-11-27 23:36:23,585 - INFO - Drag started
+2025-11-27 23:36:48,513 - INFO - Drag ended
+2025-11-27 23:36:48,627 - INFO - Fist click executed
+2025-11-27 23:36:50,091 - INFO - Fist click executed
+2025-11-27 23:36:51,743 - INFO - Fist click executed
+2025-11-27 23:36:53,512 - INFO - Right click (pinch) executed
+2025-11-27 23:37:03,254 - INFO - Right click executed
+2025-11-27 23:37:09,671 - INFO - App launcher mode ACTIVATED (on release)
+2025-11-27 23:37:12,304 - INFO - App mode auto-expired
+2025-11-27 23:37:39,392 - INFO - Right click executed
+2025-11-27 23:37:42,556 - INFO - Fist click executed
+2025-11-27 23:37:55,987 - INFO - Right click (pinch) executed
+2025-11-27 23:37:56,818 - INFO - Right click (pinch) executed
+2025-11-27 23:37:57,619 - INFO - Right click (pinch) executed
+2025-11-27 23:37:58,452 - INFO - Right click (pinch) executed
+2025-11-27 23:38:00,084 - INFO - Right click (pinch) executed
+2025-11-27 23:38:00,884 - INFO - Right click (pinch) executed
+2025-11-27 23:38:02,516 - INFO - Right click (pinch) executed
+2025-11-27 23:38:05,953 - INFO - Right click (pinch) executed
+2025-11-27 23:38:06,778 - INFO - Right click (pinch) executed
+2025-11-27 23:38:08,380 - INFO - Right click (pinch) executed
+2025-11-27 23:38:09,212 - INFO - Right click (pinch) executed
+2025-11-27 23:38:10,043 - INFO - Right click (pinch) executed
+2025-11-27 23:38:12,559 - INFO - Right click (pinch) executed
+2025-11-27 23:38:13,274 - INFO - Fist click executed
+2025-11-27 23:38:26,142 - INFO - Drag started
+2025-11-27 23:38:34,841 - INFO - Drag ended
+2025-11-27 23:38:35,054 - INFO - Right click executed
+2025-11-27 23:38:35,868 - INFO - Right click executed
+2025-11-27 23:38:39,240 - INFO - Right click executed
+2025-11-27 23:38:41,901 - INFO - Right click executed
+2025-11-27 23:38:42,631 - INFO - Fist click executed
+2025-11-27 23:38:43,469 - INFO - Fist click executed
+2025-11-27 23:38:53,483 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-27 23:38:54,915 - INFO - Selected app number 1 (held 1 sec)
+2025-11-27 23:38:54,931 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-27 23:38:54,932 - INFO - Launched app spotify via gesture (#1)
+2025-11-27 23:39:03,725 - INFO - Fist click executed
+2025-11-27 23:39:10,721 - INFO - Fist click executed
+2025-11-27 23:39:11,522 - INFO - Fist click executed
+2025-11-27 23:39:13,154 - INFO - Fist click executed
+2025-11-27 23:39:13,954 - INFO - Fist click executed
+2025-11-27 23:39:26,848 - INFO - Right click (pinch) executed
+2025-11-27 23:39:27,681 - INFO - Right click (pinch) executed
+2025-11-27 23:39:30,912 - INFO - Fist click executed
+2025-11-27 23:39:31,744 - INFO - Fist click executed
+2025-11-27 23:39:33,377 - INFO - Fist click executed
+2025-11-27 23:39:50,810 - INFO - Right click executed
+2025-11-27 23:39:53,508 - INFO - Right click executed
+2025-11-27 23:39:54,338 - INFO - Right click executed
+2025-11-27 23:39:59,097 - INFO - Right click executed
+2025-11-27 23:39:59,800 - INFO - Fist click executed
+2025-11-27 23:40:00,602 - INFO - Fist click executed
+2025-11-27 23:40:02,772 - INFO - Right click executed
+2025-11-27 23:40:03,499 - INFO - Fist click executed
+2025-11-27 23:40:04,299 - INFO - Fist click executed
+2025-11-27 23:40:11,669 - INFO - Right click executed
+2025-11-27 23:40:12,396 - INFO - Fist click executed
+2025-11-27 23:40:16,097 - INFO - Right click (pinch) executed
+2025-11-27 23:40:16,932 - INFO - Right click (pinch) executed
+2025-11-27 23:40:18,561 - INFO - Right click (pinch) executed
+2025-11-27 23:40:26,857 - INFO - Right click (pinch) executed
+2025-11-27 23:40:29,297 - INFO - Right click (pinch) executed
+2025-11-27 23:40:33,690 - INFO - Right click (pinch) executed
+2025-11-27 23:40:34,519 - INFO - Right click (pinch) executed
+2025-11-27 23:40:39,086 - INFO - Fist click executed
+2025-11-27 23:40:45,955 - INFO - Right click executed
+2025-11-27 23:40:47,787 - INFO - Fist click executed
+2025-11-27 23:40:48,684 - INFO - Drag started
+2025-11-27 23:40:50,186 - INFO - Drag ended
+2025-11-27 23:40:50,399 - INFO - Right click executed
+2025-11-27 23:40:51,043 - INFO - Drag started
+2025-11-27 23:40:55,750 - INFO - Drag ended
+2025-11-27 23:40:55,863 - INFO - Fist click executed
+2025-11-27 23:40:56,577 - INFO - Drag started
+2025-11-27 23:40:57,882 - INFO - Drag ended
+2025-11-27 23:40:57,995 - INFO - Fist click executed
+2025-11-27 23:40:58,575 - INFO - Drag started
+2025-11-27 23:40:59,615 - INFO - Drag ended
+2025-11-27 23:40:59,727 - INFO - Fist click executed
+2025-11-27 23:41:00,409 - INFO - Drag started
+2025-11-27 23:41:01,448 - INFO - Drag ended
+2025-11-27 23:41:01,561 - INFO - Fist click executed
+2025-11-27 23:41:02,208 - INFO - Drag started
+2025-11-27 23:41:02,389 - INFO - Drag ended
+2025-11-27 23:41:02,602 - INFO - Right click executed
+2025-11-27 23:41:02,853 - INFO - Drag started
+2025-11-27 23:41:06,744 - INFO - Drag ended
+2025-11-27 23:41:06,958 - INFO - Right click executed
+2025-11-27 23:41:07,672 - INFO - Fist click executed
+2025-11-27 23:41:19,607 - INFO - Scroll up executed
+2025-11-27 23:41:20,402 - INFO - Scroll up executed
+2025-11-27 23:41:30,597 - INFO - Right click executed
+2025-11-27 23:41:31,398 - INFO - Right click executed
+2025-11-27 23:41:32,230 - INFO - Right click executed
+2025-11-27 23:41:33,063 - INFO - Right click executed
+2025-11-27 23:41:33,868 - INFO - Right click executed
+2025-11-27 23:41:34,695 - INFO - Right click executed
+2025-11-27 23:41:35,500 - INFO - Right click executed
+2025-11-27 23:41:36,328 - INFO - Right click executed
+2025-11-27 23:41:37,161 - INFO - Right click executed
+2025-11-27 23:41:37,962 - INFO - Right click executed
+2025-11-27 23:41:38,795 - INFO - Right click executed
+2025-11-27 23:41:40,428 - INFO - Right click executed
+2025-11-27 23:41:41,261 - INFO - Right click executed
+2025-11-27 23:41:42,093 - INFO - Right click executed
+2025-11-27 23:41:42,926 - INFO - Right click executed
+2025-11-27 23:41:43,759 - INFO - Right click executed
+2025-11-27 23:41:44,593 - INFO - Right click executed
+2025-11-27 23:41:45,426 - INFO - Right click executed
+2025-11-27 23:41:46,259 - INFO - Right click executed
+2025-11-27 23:41:47,092 - INFO - Right click executed
+2025-11-27 23:41:47,893 - INFO - Right click executed
+2025-11-27 23:41:50,221 - INFO - Drag started
+2025-11-27 23:41:59,789 - INFO - Drag ended
+2025-11-27 23:42:00,820 - INFO - Right click executed
+2025-11-27 23:42:03,286 - INFO - Right click executed
+2025-11-27 23:42:04,118 - INFO - Right click executed
+2025-11-27 23:42:04,919 - INFO - Right click executed
+2025-11-27 23:42:05,751 - INFO - Right click executed
+2025-11-27 23:42:06,584 - INFO - Right click executed
+2025-11-27 23:42:07,417 - INFO - Right click executed
+2025-11-27 23:42:08,889 - INFO - Right click executed
+2025-11-27 23:42:09,716 - INFO - Right click executed
+2025-11-27 23:42:10,549 - INFO - Right click executed
+2025-11-27 23:42:11,381 - INFO - Right click executed
+2025-11-27 23:42:12,719 - INFO - Right click (pinch) executed
+2025-11-27 23:42:13,547 - INFO - Right click (pinch) executed
+2025-11-27 23:42:25,509 - INFO - Right click executed
+2025-11-27 23:42:28,279 - INFO - Right click executed
+2025-11-27 23:42:31,940 - INFO - Right click executed
+2025-11-27 23:42:40,166 - INFO - Fist click executed
+2025-11-27 23:42:40,998 - INFO - Fist click executed
+2025-11-27 23:42:45,007 - INFO - Right click executed
+2025-11-27 23:42:45,835 - INFO - Right click executed
+2025-11-27 23:42:48,195 - INFO - Drag started
+2025-11-27 23:42:48,936 - INFO - User requested quit
+2025-11-27 23:42:50,095 - INFO - Saved configuration to config.json
+2025-11-27 23:42:50,095 - INFO - Application shutdown complete
+2025-11-28 00:03:25,119 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:03:27,344 - INFO - Loaded configuration from config.json
+2025-11-28 00:03:28,074 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:03:28,075 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:03:28,075 - INFO - Screen resolution: 1440x900
+2025-11-28 00:03:28,075 - INFO - Attempting to open camera 0...
+2025-11-28 00:03:29,467 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:03:30,477 - INFO - Camera configured: 640x480
+2025-11-28 00:03:30,477 - INFO - Help displayed
+2025-11-28 00:03:31,482 - WARNING - Failed to grab frame
+2025-11-28 00:03:32,488 - WARNING - Failed to grab frame
+2025-11-28 00:03:40,149 - INFO - Double click executed
+2025-11-28 00:03:52,276 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-28 00:03:53,775 - INFO - Selected app number 1 (held 1 sec)
+2025-11-28 00:03:53,784 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-28 00:03:53,784 - INFO - Launched app spotify via gesture (#1)
+2025-11-28 00:04:07,315 - INFO - Double click executed
+2025-11-28 00:04:08,145 - INFO - Double click executed
+2025-11-28 00:04:16,312 - INFO - Double click executed
+2025-11-28 00:04:19,776 - INFO - Double click executed
+2025-11-28 00:04:20,609 - INFO - Double click executed
+2025-11-28 00:04:21,453 - INFO - Double click executed
+2025-11-28 00:04:23,075 - INFO - Double click executed
+2025-11-28 00:04:23,909 - INFO - Double click executed
+2025-11-28 00:04:29,306 - INFO - Double click executed
+2025-11-28 00:04:30,105 - INFO - Double click executed
+2025-11-28 00:04:32,604 - INFO - Double click executed
+2025-11-28 00:04:33,438 - INFO - Double click executed
+2025-11-28 00:04:34,271 - INFO - Double click executed
+2025-11-28 00:04:35,104 - INFO - Double click executed
+2025-11-28 00:04:35,937 - INFO - Double click executed
+2025-11-28 00:04:36,737 - INFO - Double click executed
+2025-11-28 00:04:37,567 - INFO - Double click executed
+2025-11-28 00:04:38,370 - INFO - Double click executed
+2025-11-28 00:04:39,204 - INFO - Double click executed
+2025-11-28 00:04:40,869 - INFO - Double click executed
+2025-11-28 00:04:42,501 - INFO - Double click executed
+2025-11-28 00:04:43,307 - INFO - Double click executed
+2025-11-28 00:04:44,135 - INFO - Double click executed
+2025-11-28 00:04:44,967 - INFO - Double click executed
+2025-11-28 00:04:45,800 - INFO - Double click executed
+2025-11-28 00:04:46,634 - INFO - Double click executed
+2025-11-28 00:04:48,298 - INFO - Double click executed
+2025-11-28 00:04:49,132 - INFO - Double click executed
+2025-11-28 00:04:49,965 - INFO - Double click executed
+2025-11-28 00:04:51,598 - INFO - Double click executed
+2025-11-28 00:04:53,083 - INFO - Double click executed
+2025-11-28 00:04:53,897 - INFO - Double click executed
+2025-11-28 00:04:54,731 - INFO - Double click executed
+2025-11-28 00:04:59,660 - INFO - Double click executed
+2025-11-28 00:05:00,461 - INFO - Double click executed
+2025-11-28 00:05:04,625 - INFO - Double click executed
+2025-11-28 00:05:05,458 - INFO - Double click executed
+2025-11-28 00:05:06,258 - INFO - Double click executed
+2025-11-28 00:05:07,090 - INFO - Double click executed
+2025-11-28 00:05:09,156 - INFO - Double click executed
+2025-11-28 00:05:36,730 - INFO - User requested quit
+2025-11-28 00:05:36,952 - INFO - Saved configuration to config.json
+2025-11-28 00:05:36,952 - INFO - Application shutdown complete
+2025-11-28 00:06:57,237 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:06:57,238 - INFO - Loaded configuration from config.json
+2025-11-28 00:06:57,303 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:06:57,303 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:06:57,303 - INFO - Screen resolution: 1440x900
+2025-11-28 00:06:57,303 - INFO - Attempting to open camera 0...
+2025-11-28 00:06:58,686 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:06:58,789 - INFO - Camera configured: 640x480
+2025-11-28 00:06:58,790 - INFO - Help displayed
+2025-11-28 00:07:19,330 - INFO - Double click executed
+2025-11-28 00:07:38,703 - INFO - Drag started
+2025-11-28 00:08:00,396 - INFO - Drag ended
+2025-11-28 00:08:00,510 - INFO - Scroll down executed
+2025-11-28 00:08:01,322 - INFO - Scroll down executed
+2025-11-28 00:08:02,988 - INFO - Scroll down executed
+2025-11-28 00:08:05,487 - INFO - Scroll down executed
+2025-11-28 00:08:07,121 - INFO - Scroll down executed
+2025-11-28 00:08:07,953 - INFO - Scroll down executed
+2025-11-28 00:08:11,220 - INFO - Scroll down executed
+2025-11-28 00:08:12,054 - INFO - Scroll up executed
+2025-11-28 00:08:12,886 - INFO - Scroll up executed
+2025-11-28 00:08:13,751 - INFO - Scroll up executed
+2025-11-28 00:08:14,552 - INFO - Scroll down executed
+2025-11-28 00:08:15,383 - INFO - Scroll up executed
+2025-11-28 00:08:16,185 - INFO - Scroll down executed
+2025-11-28 00:08:17,018 - INFO - Scroll down executed
+2025-11-28 00:08:17,848 - INFO - Double click executed
+2025-11-28 00:08:18,682 - INFO - Fist click executed
+2025-11-28 00:08:19,520 - INFO - Double click executed
+2025-11-28 00:08:20,348 - INFO - Double click executed
+2025-11-28 00:08:21,181 - INFO - Fist click executed
+2025-11-28 00:08:22,847 - INFO - Fist click executed
+2025-11-28 00:08:23,679 - INFO - Double click executed
+2025-11-28 00:08:24,511 - INFO - Fist click executed
+2025-11-28 00:08:25,312 - INFO - Double click executed
+2025-11-28 00:08:26,145 - INFO - Fist click executed
+2025-11-28 00:08:26,945 - INFO - Fist click executed
+2025-11-28 00:08:28,578 - INFO - Double click executed
+2025-11-28 00:08:29,411 - INFO - Fist click executed
+2025-11-28 00:08:30,244 - INFO - Fist click executed
+2025-11-28 00:08:31,077 - INFO - Fist click executed
+2025-11-28 00:08:31,910 - INFO - Double click executed
+2025-11-28 00:08:33,575 - INFO - Fist click executed
+2025-11-28 00:08:35,241 - INFO - Fist click executed
+2025-11-28 00:09:04,199 - INFO - Drag started
+2025-11-28 00:09:05,052 - INFO - Drag ended
+2025-11-28 00:09:05,372 - INFO - Drag started
+2025-11-28 00:09:06,812 - INFO - Drag ended
+2025-11-28 00:10:25,182 - INFO - Double click executed
+2025-11-28 00:10:25,998 - INFO - Fist click executed
+2025-11-28 00:10:28,480 - INFO - Fist click executed
+2025-11-28 00:10:32,730 - INFO - Fist click executed
+2025-11-28 00:10:33,530 - INFO - Fist click executed
+2025-11-28 00:10:34,363 - INFO - Double click executed
+2025-11-28 00:10:35,196 - INFO - Fist click executed
+2025-11-28 00:10:36,028 - INFO - Double click executed
+2025-11-28 00:10:36,861 - INFO - Double click executed
+2025-11-28 00:10:37,662 - INFO - Double click executed
+2025-11-28 00:10:38,492 - INFO - Fist click executed
+2025-11-28 00:10:39,294 - INFO - Double click executed
+2025-11-28 00:10:44,958 - INFO - Double click executed
+2025-11-28 00:10:45,790 - INFO - Double click executed
+2025-11-28 00:10:49,488 - INFO - Double click executed
+2025-11-28 00:10:50,321 - INFO - Fist click executed
+2025-11-28 00:10:51,155 - INFO - Double click executed
+2025-11-28 00:10:56,919 - INFO - Double click executed
+2025-11-28 00:10:57,719 - INFO - Fist click executed
+2025-11-28 00:10:58,520 - INFO - Double click executed
+2025-11-28 00:10:59,352 - INFO - Fist click executed
+2025-11-28 00:11:00,185 - INFO - Fist click executed
+2025-11-28 00:12:14,090 - INFO - Right click (pinch) executed
+2025-11-28 00:12:37,346 - INFO - User requested quit
+2025-11-28 00:12:37,534 - INFO - Saved configuration to config.json
+2025-11-28 00:12:37,534 - INFO - Application shutdown complete
+2025-11-28 00:13:08,470 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:13:08,471 - INFO - Loaded configuration from config.json
+2025-11-28 00:13:08,528 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:13:08,528 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:13:08,528 - INFO - Screen resolution: 1440x900
+2025-11-28 00:13:08,528 - INFO - Attempting to open camera 0...
+2025-11-28 00:13:11,806 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:13:11,910 - INFO - Camera configured: 640x480
+2025-11-28 00:13:11,910 - INFO - Help displayed
+2025-11-28 00:13:16,736 - INFO - Scroll up executed
+2025-11-28 00:13:17,566 - INFO - Scroll up executed
+2025-11-28 00:13:18,397 - INFO - Scroll down executed
+2025-11-28 00:13:19,131 - INFO - Drag started
+2025-11-28 00:13:27,268 - INFO - Drag ended
+2025-11-28 00:13:31,065 - INFO - Drag started
+2025-11-28 00:13:36,529 - INFO - Drag ended
+2025-11-28 00:14:53,455 - INFO - User requested quit
+2025-11-28 00:14:54,573 - INFO - Saved configuration to config.json
+2025-11-28 00:14:54,573 - INFO - Application shutdown complete
+2025-11-28 00:14:58,851 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:14:58,851 - INFO - Loaded configuration from config.json
+2025-11-28 00:14:59,840 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:14:59,841 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:14:59,841 - INFO - Screen resolution: 1440x900
+2025-11-28 00:14:59,841 - INFO - Attempting to open camera 0...
+2025-11-28 00:15:01,177 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:15:01,279 - INFO - Camera configured: 640x480
+2025-11-28 00:15:01,280 - INFO - Help displayed
+2025-11-28 00:15:21,367 - INFO - Right click (pinch) executed
+2025-11-28 00:15:40,777 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-28 00:15:42,143 - INFO - Selected app number 1 (held 1 sec)
+2025-11-28 00:15:42,153 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-28 00:15:42,154 - INFO - Launched app spotify via gesture (#1)
+2025-11-28 00:16:00,719 - INFO - Scroll down executed
+2025-11-28 00:16:01,548 - INFO - Scroll down executed
+2025-11-28 00:16:34,310 - INFO - User requested quit
+2025-11-28 00:16:34,515 - INFO - Saved configuration to config.json
+2025-11-28 00:16:34,515 - INFO - Application shutdown complete
+2025-11-28 00:17:24,083 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:17:24,084 - INFO - Loaded configuration from config.json
+2025-11-28 00:17:24,138 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:17:24,138 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:17:24,138 - INFO - Screen resolution: 1440x900
+2025-11-28 00:17:24,138 - INFO - Attempting to open camera 0...
+2025-11-28 00:17:25,514 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:17:25,617 - INFO - Camera configured: 640x480
+2025-11-28 00:17:25,617 - INFO - Help displayed
+2025-11-28 00:18:03,748 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-28 00:18:04,981 - INFO - Selected app number 1 (held 1 sec)
+2025-11-28 00:18:04,993 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-28 00:18:04,993 - INFO - Launched app spotify via gesture (#1)
+2025-11-28 00:19:23,367 - INFO - Scroll down executed
+2025-11-28 00:19:24,192 - INFO - Scroll down executed
+2025-11-28 00:19:25,025 - INFO - Scroll down executed
+2025-11-28 00:19:25,335 - INFO - Drag started
+2025-11-28 00:19:26,181 - INFO - Drag ended
+2025-11-28 00:19:27,258 - INFO - Drag started
+2025-11-28 00:19:27,863 - INFO - Drag ended
+2025-11-28 00:19:28,790 - INFO - Scroll down executed
+2025-11-28 00:19:29,390 - INFO - Drag started
+2025-11-28 00:19:29,967 - INFO - Drag ended
+2025-11-28 00:19:31,089 - INFO - Drag started
+2025-11-28 00:19:31,502 - INFO - Drag ended
+2025-11-28 00:19:31,799 - INFO - Scroll down executed
+2025-11-28 00:19:35,921 - INFO - Drag started
+2025-11-28 00:19:36,096 - INFO - Drag ended
+2025-11-28 00:19:37,853 - INFO - Scroll down executed
+2025-11-28 00:19:38,687 - INFO - Scroll down executed
+2025-11-28 00:19:39,518 - INFO - Scroll down executed
+2025-11-28 00:19:40,319 - INFO - Scroll down executed
+2025-11-28 00:19:41,153 - INFO - Scroll down executed
+2025-11-28 00:19:41,985 - INFO - Scroll down executed
+2025-11-28 00:19:42,751 - INFO - Drag started
+2025-11-28 00:19:42,933 - INFO - Drag ended
+2025-11-28 00:19:43,851 - INFO - Scroll up executed
+2025-11-28 00:19:44,684 - INFO - Scroll up executed
+2025-11-28 00:19:45,516 - INFO - Scroll down executed
+2025-11-28 00:19:47,150 - INFO - Scroll down executed
+2025-11-28 00:19:47,995 - INFO - Scroll down executed
+2025-11-28 00:19:49,682 - INFO - Scroll down executed
+2025-11-28 00:19:53,014 - INFO - Scroll down executed
+2025-11-28 00:19:53,848 - INFO - Scroll down executed
+2025-11-28 00:19:54,680 - INFO - Scroll down executed
+2025-11-28 00:19:55,146 - INFO - Drag started
+2025-11-28 00:19:55,668 - INFO - Drag ended
+2025-11-28 00:19:56,715 - INFO - Scroll up executed
+2025-11-28 00:20:01,881 - INFO - Scroll down executed
+2025-11-28 00:20:07,839 - INFO - Scroll down executed
+2025-11-28 00:20:10,172 - INFO - User requested quit
+2025-11-28 00:20:11,730 - INFO - Saved configuration to config.json
+2025-11-28 00:20:11,731 - INFO - Application shutdown complete
+2025-11-28 00:37:04,433 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:37:04,433 - INFO - Loaded configuration from config.json
+2025-11-28 00:37:05,318 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:37:05,318 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:37:05,318 - INFO - Screen resolution: 1440x900
+2025-11-28 00:37:05,318 - INFO - Attempting to open camera 0...
+2025-11-28 00:37:09,071 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:37:10,080 - INFO - Camera configured: 640x480
+2025-11-28 00:37:10,081 - INFO - Help displayed
+2025-11-28 00:37:11,086 - WARNING - Failed to grab frame
+2025-11-28 00:37:15,734 - INFO - Drag started
+2025-11-28 00:37:16,762 - INFO - Drag ended
+2025-11-28 00:37:17,625 - INFO - Drag started
+2025-11-28 00:37:18,459 - INFO - Drag ended
+2025-11-28 00:37:19,225 - INFO - Drag started
+2025-11-28 00:37:24,436 - INFO - Drag ended
+2025-11-28 00:37:24,723 - INFO - Drag started
+2025-11-28 00:37:26,787 - INFO - Drag ended
+2025-11-28 00:37:27,106 - INFO - Drag started
+2025-11-28 00:37:27,264 - INFO - Drag ended
+2025-11-28 00:37:28,094 - INFO - Drag started
+2025-11-28 00:37:29,604 - INFO - Drag ended
+2025-11-28 00:37:29,717 - INFO - Scroll up executed
+2025-11-28 00:37:31,021 - INFO - Drag started
+2025-11-28 00:37:32,054 - INFO - Drag ended
+2025-11-28 00:37:33,361 - INFO - Drag started
+2025-11-28 00:37:37,652 - INFO - User requested quit
+2025-11-28 00:37:37,806 - INFO - Saved configuration to config.json
+2025-11-28 00:37:37,806 - INFO - Application shutdown complete
+2025-11-28 00:53:36,773 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:53:36,774 - INFO - Loaded configuration from config.json
+2025-11-28 00:53:37,434 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:53:37,434 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:53:37,435 - INFO - Screen resolution: 1440x900
+2025-11-28 00:53:37,435 - INFO - Attempting to open camera 0...
+2025-11-28 00:53:38,836 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:53:39,842 - INFO - Camera configured: 640x480
+2025-11-28 00:53:39,842 - INFO - Help displayed
+2025-11-28 00:53:40,843 - WARNING - Failed to grab frame
+2025-11-28 00:53:47,457 - INFO - Drag started
+2025-11-28 00:53:47,623 - INFO - Drag ended
+2025-11-28 00:53:47,823 - INFO - Drag started
+2025-11-28 00:54:05,653 - INFO - Drag ended
+2025-11-28 00:54:08,917 - INFO - Drag started
+2025-11-28 00:54:27,695 - INFO - Drag ended
+2025-11-28 00:54:28,087 - INFO - Drag started
+2025-11-28 00:54:29,753 - INFO - Drag ended
+2025-11-28 00:54:29,866 - INFO - Scroll down executed
+2025-11-28 00:54:30,109 - INFO - Drag started
+2025-11-28 00:54:32,938 - INFO - Drag ended
+2025-11-28 00:54:44,601 - INFO - Drag started
+2025-11-28 00:54:49,332 - INFO - Drag ended
+2025-11-28 00:54:53,100 - INFO - Drag started
+2025-11-28 00:54:54,197 - INFO - Drag ended
+2025-11-28 00:54:57,730 - INFO - Drag started
+2025-11-28 00:54:59,065 - INFO - Drag ended
+2025-11-28 00:54:59,364 - INFO - Drag started
+2025-11-28 00:55:02,561 - INFO - Drag ended
+2025-11-28 00:55:06,364 - INFO - Drag started
+2025-11-28 00:56:00,349 - INFO - User requested quit
+2025-11-28 00:56:00,538 - INFO - Saved configuration to config.json
+2025-11-28 00:56:00,538 - INFO - Application shutdown complete
+2025-11-28 00:56:06,996 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 00:56:06,996 - INFO - Loaded configuration from config.json
+2025-11-28 00:56:07,054 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 00:56:07,054 - INFO - AppLauncher initialized for Darwin
+2025-11-28 00:56:07,054 - INFO - Screen resolution: 1440x900
+2025-11-28 00:56:07,054 - INFO - Attempting to open camera 0...
+2025-11-28 00:56:08,384 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 00:56:08,490 - INFO - Camera configured: 640x480
+2025-11-28 00:56:08,490 - INFO - Help displayed
+2025-11-28 00:57:33,410 - INFO - Scroll down executed
+2025-11-28 00:57:34,242 - INFO - Scroll down executed
+2025-11-28 00:57:35,042 - INFO - Scroll down executed
+2025-11-28 00:57:35,876 - INFO - Scroll down executed
+2025-11-28 00:57:50,307 - INFO - Scroll up executed
+2025-11-28 00:57:51,134 - INFO - Scroll up executed
+2025-11-28 00:57:51,967 - INFO - Scroll down executed
+2025-11-28 00:57:52,800 - INFO - Scroll down executed
+2025-11-28 00:58:56,441 - INFO - Scroll down executed
+2025-11-28 00:58:57,274 - INFO - Scroll down executed
+2025-11-28 00:58:58,106 - INFO - Scroll down executed
+2025-11-28 00:58:59,021 - INFO - Scroll up executed
+2025-11-28 00:58:59,840 - INFO - Scroll down executed
+2025-11-28 00:59:00,640 - INFO - Scroll down executed
+2025-11-28 00:59:07,605 - INFO - Scroll down executed
+2025-11-28 01:04:35,927 - INFO - User requested quit
+2025-11-28 01:04:37,296 - INFO - Saved configuration to config.json
+2025-11-28 01:04:37,297 - INFO - Application shutdown complete
+2025-11-28 01:04:46,601 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:04:46,602 - INFO - Loaded configuration from config.json
+2025-11-28 01:04:47,707 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:04:47,708 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:04:47,708 - INFO - Screen resolution: 1440x900
+2025-11-28 01:04:47,708 - INFO - Attempting to open camera 0...
+2025-11-28 01:04:49,073 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:04:49,175 - INFO - Camera configured: 640x480
+2025-11-28 01:04:49,175 - INFO - Help displayed
+2025-11-28 01:04:52,503 - ERROR - Unexpected error: 'GestureRecognizer' object has no attribute '_is_l_shape'
+Traceback (most recent call last):
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 787, in run
+    gesture, finger_count, app_number = self.recognizer.detect(fingers, hand)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 326, in detect
+    is_l = self._is_l_shape(fingers, lmList)
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'GestureRecognizer' object has no attribute '_is_l_shape'
+2025-11-28 01:04:52,586 - INFO - Saved configuration to config.json
+2025-11-28 01:04:52,586 - INFO - Application shutdown complete
+2025-11-28 01:04:59,885 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:04:59,885 - INFO - Loaded configuration from config.json
+2025-11-28 01:04:59,920 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:04:59,920 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:04:59,920 - INFO - Screen resolution: 1440x900
+2025-11-28 01:04:59,921 - INFO - Attempting to open camera 0...
+2025-11-28 01:05:01,228 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:05:01,332 - INFO - Camera configured: 640x480
+2025-11-28 01:05:01,332 - INFO - Help displayed
+2025-11-28 01:05:02,926 - ERROR - Unexpected error: 'GestureRecognizer' object has no attribute '_is_l_shape'
+Traceback (most recent call last):
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 787, in run
+    gesture, finger_count, app_number = self.recognizer.detect(fingers, hand)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 326, in detect
+    is_l = self._is_l_shape(fingers, lmList)
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'GestureRecognizer' object has no attribute '_is_l_shape'
+2025-11-28 01:05:03,012 - INFO - Saved configuration to config.json
+2025-11-28 01:05:03,012 - INFO - Application shutdown complete
+2025-11-28 01:05:17,861 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:05:17,861 - INFO - Loaded configuration from config.json
+2025-11-28 01:05:17,896 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:05:17,896 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:05:17,896 - INFO - Screen resolution: 1440x900
+2025-11-28 01:05:17,896 - INFO - Attempting to open camera 0...
+2025-11-28 01:05:19,205 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:05:19,309 - INFO - Camera configured: 640x480
+2025-11-28 01:05:19,309 - INFO - Help displayed
+2025-11-28 01:05:25,071 - ERROR - Unexpected error: 'GestureRecognizer' object has no attribute '_is_l_shape'
+Traceback (most recent call last):
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 787, in run
+    gesture, finger_count, app_number = self.recognizer.detect(fingers, hand)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 326, in detect
+    is_l = self._is_l_shape(fingers, lmList)
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'GestureRecognizer' object has no attribute '_is_l_shape'
+2025-11-28 01:05:25,150 - INFO - Saved configuration to config.json
+2025-11-28 01:05:25,150 - INFO - Application shutdown complete
+2025-11-28 01:07:04,905 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:07:04,906 - INFO - Loaded configuration from config.json
+2025-11-28 01:07:04,947 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:07:04,947 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:07:04,948 - INFO - Screen resolution: 1440x900
+2025-11-28 01:07:04,948 - INFO - Attempting to open camera 0...
+2025-11-28 01:07:06,269 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:07:06,371 - INFO - Camera configured: 640x480
+2025-11-28 01:07:06,371 - INFO - Help displayed
+2025-11-28 01:07:08,569 - ERROR - Unexpected error: cannot unpack non-iterable NoneType object
+Traceback (most recent call last):
+  File "/Users/khantzayar/Desktop/Computer Vision/gesture_controller.py", line 829, in run
+    gesture, finger_count, app_number = self.recognizer.detect(fingers, hand)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+2025-11-28 01:07:08,651 - INFO - Saved configuration to config.json
+2025-11-28 01:07:08,651 - INFO - Application shutdown complete
+2025-11-28 01:08:15,345 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:08:15,346 - INFO - Loaded configuration from config.json
+2025-11-28 01:08:15,386 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:08:15,386 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:08:15,386 - INFO - Screen resolution: 1440x900
+2025-11-28 01:08:15,386 - INFO - Attempting to open camera 0...
+2025-11-28 01:08:16,713 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:08:16,816 - INFO - Camera configured: 640x480
+2025-11-28 01:08:16,816 - INFO - Help displayed
+2025-11-28 01:08:23,910 - INFO - Scroll up executed
+2025-11-28 01:08:24,738 - INFO - Scroll up executed
+2025-11-28 01:08:25,571 - INFO - Scroll down executed
+2025-11-28 01:08:32,189 - INFO - App launcher mode ACTIVATED (on hold)
+2025-11-28 01:08:33,588 - INFO - Selected app number 1 (held 1 sec)
+2025-11-28 01:08:33,598 - INFO - Successfully launched spotify with command: open -a Spotify
+2025-11-28 01:08:33,598 - INFO - Launched app spotify via gesture (#1)
+2025-11-28 01:08:39,669 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:39,955 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:40,155 - INFO - Started drag (pinch hold)
+2025-11-28 01:08:42,464 - INFO - Drag ended (pinch release)
+2025-11-28 01:08:42,644 - INFO - Started drag (pinch hold)
+2025-11-28 01:08:42,818 - INFO - Drag ended (safety)
+2025-11-28 01:08:46,132 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:46,417 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:46,582 - INFO - Started drag (pinch hold)
+2025-11-28 01:08:48,330 - INFO - Drag ended (pinch release)
+2025-11-28 01:08:48,510 - INFO - Started drag (pinch hold)
+2025-11-28 01:08:48,682 - INFO - Drag ended (safety)
+2025-11-28 01:08:49,660 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:49,948 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:08:54,728 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:55,015 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:55,564 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:55,994 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:56,827 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:59,326 - INFO - Right click (pinch tap) executed
+2025-11-28 01:08:59,621 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:08:59,913 - INFO - Right click (pinch tap) executed
+2025-11-28 01:09:00,177 - INFO - Right click (pinch tap) executed
+2025-11-28 01:09:00,343 - INFO - Started drag (pinch hold)
+2025-11-28 01:09:01,524 - INFO - Drag ended (pinch release)
+2025-11-28 01:09:01,704 - INFO - Started drag (pinch hold)
+2025-11-28 01:09:01,874 - INFO - Drag ended (safety)
+2025-11-28 01:12:30,376 - INFO - Right click (pinch tap) executed
+2025-11-28 01:12:38,310 - INFO - User requested quit
+2025-11-28 01:12:38,527 - INFO - Saved configuration to config.json
+2025-11-28 01:12:38,528 - INFO - Application shutdown complete
+2025-11-28 01:12:39,714 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:12:39,715 - INFO - Loaded configuration from config.json
+2025-11-28 01:12:39,782 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:12:39,782 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:12:39,782 - INFO - Screen resolution: 1440x900
+2025-11-28 01:12:39,783 - INFO - Attempting to open camera 0...
+2025-11-28 01:12:40,141 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:12:40,262 - INFO - Camera configured: 640x480
+2025-11-28 01:12:40,262 - INFO - Help displayed
+2025-11-28 01:12:44,195 - INFO - User requested quit
+2025-11-28 01:12:44,293 - INFO - Saved configuration to config.json
+2025-11-28 01:12:44,293 - INFO - Application shutdown complete
+2025-11-28 01:12:48,536 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:12:48,537 - INFO - Loaded configuration from config.json
+2025-11-28 01:12:48,573 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:12:48,573 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:12:48,574 - INFO - Screen resolution: 1440x900
+2025-11-28 01:12:48,574 - INFO - Attempting to open camera 0...
+2025-11-28 01:12:49,856 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:12:49,960 - INFO - Camera configured: 640x480
+2025-11-28 01:12:49,961 - INFO - Help displayed
+2025-11-28 01:14:59,674 - WARNING - Failed to grab frame
+2025-11-28 01:15:00,681 - WARNING - Failed to grab frame
+2025-11-28 01:15:01,683 - WARNING - Failed to grab frame
+2025-11-28 01:15:02,687 - WARNING - Failed to grab frame
+2025-11-28 01:15:03,690 - WARNING - Failed to grab frame
+2025-11-28 01:15:04,694 - WARNING - Failed to grab frame
+2025-11-28 01:15:05,698 - WARNING - Failed to grab frame
+2025-11-28 01:15:25,234 - WARNING - Failed to grab frame
+2025-11-28 01:15:26,238 - WARNING - Failed to grab frame
+2025-11-28 01:15:27,241 - WARNING - Failed to grab frame
+2025-11-28 01:15:28,243 - WARNING - Failed to grab frame
+2025-11-28 01:15:29,247 - WARNING - Failed to grab frame
+2025-11-28 01:15:30,250 - WARNING - Failed to grab frame
+2025-11-28 01:15:31,254 - WARNING - Failed to grab frame
+2025-11-28 01:15:32,258 - WARNING - Failed to grab frame
+2025-11-28 01:15:33,261 - WARNING - Failed to grab frame
+2025-11-28 01:15:34,265 - WARNING - Failed to grab frame
+2025-11-28 01:15:35,268 - WARNING - Failed to grab frame
+2025-11-28 01:15:36,270 - WARNING - Failed to grab frame
+2025-11-28 01:15:37,274 - WARNING - Failed to grab frame
+2025-11-28 01:15:38,278 - WARNING - Failed to grab frame
+2025-11-28 01:15:39,281 - WARNING - Failed to grab frame
+2025-11-28 01:16:07,236 - WARNING - Failed to grab frame
+2025-11-28 01:16:08,238 - WARNING - Failed to grab frame
+2025-11-28 01:16:09,240 - WARNING - Failed to grab frame
+2025-11-28 01:16:10,243 - WARNING - Failed to grab frame
+2025-11-28 01:16:11,246 - WARNING - Failed to grab frame
+2025-11-28 01:16:12,249 - WARNING - Failed to grab frame
+2025-11-28 01:16:13,252 - WARNING - Failed to grab frame
+2025-11-28 01:16:14,254 - WARNING - Failed to grab frame
+2025-11-28 01:17:36,041 - WARNING - Failed to grab frame
+2025-11-28 01:17:37,044 - WARNING - Failed to grab frame
+2025-11-28 01:17:38,045 - WARNING - Failed to grab frame
+2025-11-28 01:17:39,048 - WARNING - Failed to grab frame
+2025-11-28 01:17:40,051 - WARNING - Failed to grab frame
+2025-11-28 01:17:41,054 - WARNING - Failed to grab frame
+2025-11-28 01:17:42,056 - WARNING - Failed to grab frame
+2025-11-28 01:18:58,158 - WARNING - Failed to grab frame
+2025-11-28 01:18:59,165 - WARNING - Failed to grab frame
+2025-11-28 01:19:00,168 - WARNING - Failed to grab frame
+2025-11-28 01:19:01,170 - WARNING - Failed to grab frame
+2025-11-28 01:19:02,173 - WARNING - Failed to grab frame
+2025-11-28 01:19:03,176 - WARNING - Failed to grab frame
+2025-11-28 01:19:04,176 - WARNING - Failed to grab frame
+2025-11-28 01:19:05,179 - WARNING - Failed to grab frame
+2025-11-28 01:22:07,246 - WARNING - Failed to grab frame
+2025-11-28 01:22:08,248 - WARNING - Failed to grab frame
+2025-11-28 01:22:09,249 - WARNING - Failed to grab frame
+2025-11-28 01:22:10,252 - WARNING - Failed to grab frame
+2025-11-28 01:22:11,255 - WARNING - Failed to grab frame
+2025-11-28 01:22:12,257 - WARNING - Failed to grab frame
+2025-11-28 01:22:13,258 - WARNING - Failed to grab frame
+2025-11-28 01:24:12,213 - WARNING - Failed to grab frame
+2025-11-28 01:24:13,215 - WARNING - Failed to grab frame
+2025-11-28 01:24:14,217 - WARNING - Failed to grab frame
+2025-11-28 01:24:15,220 - WARNING - Failed to grab frame
+2025-11-28 01:24:16,223 - WARNING - Failed to grab frame
+2025-11-28 01:24:17,226 - WARNING - Failed to grab frame
+2025-11-28 01:24:18,227 - WARNING - Failed to grab frame
+2025-11-28 01:24:19,230 - WARNING - Failed to grab frame
+2025-11-28 01:24:31,482 - WARNING - Failed to grab frame
+2025-11-28 01:24:32,484 - WARNING - Failed to grab frame
+2025-11-28 01:24:33,487 - WARNING - Failed to grab frame
+2025-11-28 01:24:34,492 - WARNING - Failed to grab frame
+2025-11-28 01:24:35,494 - WARNING - Failed to grab frame
+2025-11-28 01:24:36,496 - WARNING - Failed to grab frame
+2025-11-28 01:24:37,498 - WARNING - Failed to grab frame
+2025-11-28 01:24:38,500 - WARNING - Failed to grab frame
+2025-11-28 01:32:28,960 - WARNING - Failed to grab frame
+2025-11-28 01:32:29,962 - WARNING - Failed to grab frame
+2025-11-28 01:32:30,964 - WARNING - Failed to grab frame
+2025-11-28 01:32:31,967 - WARNING - Failed to grab frame
+2025-11-28 01:32:32,968 - WARNING - Failed to grab frame
+2025-11-28 01:32:33,971 - WARNING - Failed to grab frame
+2025-11-28 01:32:34,973 - WARNING - Failed to grab frame
+2025-11-28 01:32:35,975 - WARNING - Failed to grab frame
+2025-11-28 01:32:36,977 - WARNING - Failed to grab frame
+2025-11-28 01:32:37,978 - WARNING - Failed to grab frame
+2025-11-28 01:32:38,980 - WARNING - Failed to grab frame
+2025-11-28 01:32:39,983 - WARNING - Failed to grab frame
+2025-11-28 01:32:40,986 - WARNING - Failed to grab frame
+2025-11-28 01:32:41,989 - WARNING - Failed to grab frame
+2025-11-28 01:32:42,992 - WARNING - Failed to grab frame
+2025-11-28 01:32:43,993 - WARNING - Failed to grab frame
+2025-11-28 01:32:49,159 - WARNING - Failed to grab frame
+2025-11-28 01:32:50,161 - WARNING - Failed to grab frame
+2025-11-28 01:32:51,163 - WARNING - Failed to grab frame
+2025-11-28 01:32:52,165 - WARNING - Failed to grab frame
+2025-11-28 01:32:53,166 - WARNING - Failed to grab frame
+2025-11-28 01:32:54,167 - WARNING - Failed to grab frame
+2025-11-28 01:32:55,169 - WARNING - Failed to grab frame
+2025-11-28 01:32:56,170 - WARNING - Failed to grab frame
+2025-11-28 01:32:57,172 - WARNING - Failed to grab frame
+2025-11-28 01:32:58,174 - WARNING - Failed to grab frame
+2025-11-28 01:32:59,175 - WARNING - Failed to grab frame
+2025-11-28 01:33:42,112 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:33:42,113 - INFO - Loaded configuration from config.json
+2025-11-28 01:33:42,840 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:33:42,840 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:33:42,841 - INFO - Screen resolution: 1440x900
+2025-11-28 01:33:42,841 - INFO - Attempting to open camera 0...
+2025-11-28 01:33:44,206 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:33:44,309 - INFO - Camera configured: 640x480
+2025-11-28 01:33:44,309 - INFO - Help displayed
+2025-11-28 01:33:58,401 - INFO - Scroll up executed
+2025-11-28 01:33:59,228 - INFO - Scroll up executed
+2025-11-28 01:34:00,029 - INFO - Scroll down executed
+2025-11-28 01:34:00,862 - INFO - Scroll down executed
+2025-11-28 01:34:01,699 - INFO - Scroll down executed
+2025-11-28 01:34:25,317 - INFO - Scroll up executed
+2025-11-28 01:34:26,149 - INFO - Scroll up executed
+2025-11-28 01:34:27,451 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:27,816 - INFO - Scroll up executed
+2025-11-28 01:34:33,672 - INFO - User requested quit
+2025-11-28 01:34:33,803 - INFO - Saved configuration to config.json
+2025-11-28 01:34:33,803 - INFO - Application shutdown complete
+2025-11-28 01:34:39,661 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:34:39,661 - INFO - Loaded configuration from config.json
+2025-11-28 01:34:39,709 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:34:39,709 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:34:39,709 - INFO - Screen resolution: 1440x900
+2025-11-28 01:34:39,709 - INFO - Attempting to open camera 0...
+2025-11-28 01:34:41,018 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:34:41,121 - INFO - Camera configured: 640x480
+2025-11-28 01:34:41,121 - INFO - Help displayed
+2025-11-28 01:34:45,643 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:45,928 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:46,106 - INFO - Started drag (pinch hold) at (127,230)
+2025-11-28 01:34:47,107 - INFO - Drag ended (pinch release)
+2025-11-28 01:34:47,300 - INFO - Started drag (pinch hold) at (220,237)
+2025-11-28 01:34:47,497 - INFO - Drag ended (safety)
+2025-11-28 01:34:53,012 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:53,294 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:53,470 - INFO - Started drag (pinch hold) at (682,236)
+2025-11-28 01:34:54,606 - INFO - Drag ended (pinch release)
+2025-11-28 01:34:54,790 - INFO - Started drag (pinch hold) at (698,278)
+2025-11-28 01:34:55,045 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:55,327 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:56,471 - INFO - Drag ended (pinch release)
+2025-11-28 01:34:56,660 - INFO - Started drag (pinch hold) at (698,269)
+2025-11-28 01:34:56,926 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:57,193 - INFO - Right click (pinch tap) executed
+2025-11-28 01:34:59,003 - INFO - Drag ended (pinch release)
+2025-11-28 01:34:59,204 - INFO - Started drag (pinch hold) at (648,272)
+2025-11-28 01:34:59,394 - INFO - Drag ended (safety)
+2025-11-28 01:35:01,837 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:02,125 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:02,301 - INFO - Started drag (pinch hold) at (685,242)
+2025-11-28 01:35:04,568 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:04,851 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:05,121 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:05,387 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:05,655 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:12,532 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:12,819 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:12,996 - INFO - Started drag (pinch hold) at (781,261)
+2025-11-28 01:35:16,398 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:16,666 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:16,956 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:17,528 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:17,819 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:18,337 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:18,619 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:21,764 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:22,048 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:22,226 - INFO - Started drag (pinch hold) at (707,271)
+2025-11-28 01:35:24,994 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:25,274 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:25,551 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:32,026 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:32,793 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:33,138 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:33,471 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:33,744 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:34,199 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:34,971 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:35,241 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:35,414 - INFO - Started drag (pinch hold) at (746,82)
+2025-11-28 01:35:36,124 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:36,400 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:36,659 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:37,267 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:37,666 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:37,947 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:38,245 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:38,546 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:38,719 - INFO - Started drag (pinch hold) at (704,111)
+2025-11-28 01:35:40,054 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:40,247 - INFO - Started drag (pinch hold) at (660,120)
+2025-11-28 01:35:40,445 - INFO - Drag ended (safety)
+2025-11-28 01:35:45,124 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:45,410 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:45,624 - INFO - Started drag (pinch hold) at (736,74)
+2025-11-28 01:35:48,584 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:48,866 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:49,138 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:49,405 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:49,794 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:50,074 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:50,282 - INFO - Started drag (pinch hold) at (639,142)
+2025-11-28 01:35:50,528 - INFO - Drag ended (pinch release)
+2025-11-28 01:35:50,801 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:51,070 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:35:51,460 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:51,721 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:53,218 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:53,507 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:57,988 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:58,270 - INFO - Right click (pinch tap) executed
+2025-11-28 01:35:58,481 - INFO - Started drag (pinch hold) at (347,64)
+2025-11-28 01:36:00,680 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:00,871 - INFO - Started drag (pinch hold) at (326,119)
+2025-11-28 01:36:01,071 - INFO - Drag ended (safety)
+2025-11-28 01:36:13,811 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:14,098 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:14,718 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:14,994 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:15,550 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:15,828 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:16,004 - INFO - Started drag (pinch hold) at (763,92)
+2025-11-28 01:36:16,315 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:16,506 - INFO - Started drag (pinch hold) at (756,96)
+2025-11-28 01:36:16,797 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:17,061 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:17,281 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:17,881 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:18,162 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:18,337 - INFO - Started drag (pinch hold) at (744,112)
+2025-11-28 01:36:18,585 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:32,273 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:32,613 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:32,888 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:34,467 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:34,756 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:34,929 - INFO - Started drag (pinch hold) at (754,105)
+2025-11-28 01:36:35,179 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:35,454 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:35,719 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:35,898 - INFO - Started drag (pinch hold) at (754,115)
+2025-11-28 01:36:36,087 - INFO - Drag ended (pinch release)
+2025-11-28 01:36:38,166 - INFO - Right click (pinch tap) executed
+2025-11-28 01:36:59,993 - INFO - Scroll down executed
+2025-11-28 01:37:00,823 - INFO - Scroll down executed
+2025-11-28 01:37:18,252 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:18,538 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:30,178 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:30,471 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:31,219 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:31,480 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:31,685 - INFO - Started drag (pinch hold) at (739,312)
+2025-11-28 01:37:31,865 - INFO - Drag ended (pinch release)
+2025-11-28 01:37:32,190 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:32,466 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:32,641 - INFO - Started drag (pinch hold) at (740,331)
+2025-11-28 01:37:32,833 - INFO - Drag ended (pinch release)
+2025-11-28 01:37:33,412 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:33,701 - INFO - Right click (pinch tap) executed
+2025-11-28 01:37:33,912 - INFO - Started drag (pinch hold) at (723,339)
+2025-11-28 01:37:34,099 - INFO - Drag ended (pinch release)
+2025-11-28 01:37:39,172 - INFO - User requested quit
+2025-11-28 01:37:39,273 - INFO - Saved configuration to config.json
+2025-11-28 01:37:39,273 - INFO - Application shutdown complete
+2025-11-28 01:40:53,123 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:40:53,125 - INFO - Loaded configuration from config.json
+2025-11-28 01:40:54,427 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:40:54,428 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:40:54,428 - INFO - Screen resolution: 1440x900
+2025-11-28 01:40:54,428 - INFO - Attempting to open camera 0...
+2025-11-28 01:40:55,761 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:40:55,863 - INFO - Camera configured: 640x480
+2025-11-28 01:40:55,863 - INFO - Help displayed
+2025-11-28 01:41:24,481 - INFO - Scroll up executed
+2025-11-28 01:41:25,314 - INFO - Scroll up executed
+2025-11-28 01:41:46,934 - INFO - Scroll down executed
+2025-11-28 01:41:48,599 - INFO - Scroll down executed
+2025-11-28 01:41:49,400 - INFO - Scroll down executed
+2025-11-28 01:41:50,233 - INFO - Scroll down executed
+2025-11-28 01:43:01,907 - INFO - Scroll down executed
+2025-11-28 01:43:02,704 - INFO - Scroll down executed
+2025-11-28 01:43:03,537 - INFO - Scroll down executed
+2025-11-28 01:43:04,366 - INFO - Scroll down executed
+2025-11-28 01:43:05,208 - INFO - Scroll down executed
+2025-11-28 01:43:06,035 - INFO - Scroll down executed
+2025-11-28 01:43:06,869 - INFO - Scroll down executed
+2025-11-28 01:43:07,702 - INFO - Scroll down executed
+2025-11-28 01:43:08,501 - INFO - Scroll down executed
+2025-11-28 01:43:09,334 - INFO - Scroll down executed
+2025-11-28 01:43:56,738 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:44:40,837 - INFO - User requested quit
+2025-11-28 01:44:41,015 - INFO - Saved configuration to config.json
+2025-11-28 01:44:41,015 - INFO - Application shutdown complete
+2025-11-28 01:45:03,475 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:45:03,476 - INFO - Loaded configuration from config.json
+2025-11-28 01:45:03,535 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:45:03,535 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:45:03,536 - INFO - Screen resolution: 1440x900
+2025-11-28 01:45:03,536 - INFO - Attempting to open camera 0...
+2025-11-28 01:45:04,879 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:45:04,985 - INFO - Camera configured: 640x480
+2025-11-28 01:45:04,985 - INFO - Help displayed
+2025-11-28 01:45:15,089 - INFO - Scroll down executed
+2025-11-28 01:45:15,901 - INFO - Scroll down executed
+2025-11-28 01:45:16,734 - INFO - Scroll down executed
+2025-11-28 01:45:17,567 - INFO - Scroll down executed
+2025-11-28 01:45:31,361 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:46:02,832 - INFO - Right click (pinch fallback) executed
+2025-11-28 01:47:55,402 - INFO - Scroll down executed
+2025-11-28 01:47:59,666 - INFO - Scroll down executed
+2025-11-28 01:48:00,504 - INFO - Scroll down executed
+2025-11-28 01:48:01,338 - INFO - Scroll down executed
+2025-11-28 01:48:02,165 - INFO - Scroll down executed
+2025-11-28 01:48:03,003 - INFO - Scroll down executed
+2025-11-28 01:48:03,831 - INFO - Scroll down executed
+2025-11-28 01:48:19,608 - INFO - Scroll down executed
+2025-11-28 01:50:15,172 - INFO - User requested quit
+2025-11-28 01:50:15,273 - INFO - Saved configuration to config.json
+2025-11-28 01:50:15,273 - INFO - Application shutdown complete
+2025-11-28 01:50:32,084 - INFO - Initializing AI Virtual Mouse Controller
+2025-11-28 01:50:32,085 - INFO - Loaded configuration from config.json
+2025-11-28 01:50:32,127 - INFO - Loaded 6 app configurations from apps_config.json
+2025-11-28 01:50:32,127 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:50:32,127 - INFO - Screen resolution: 1440x900
+2025-11-28 01:50:32,127 - INFO - Attempting to open camera 0...
+2025-11-28 01:50:33,448 - INFO - ✓ Camera 0 initialized successfully
+2025-11-28 01:50:33,550 - INFO - Camera configured: 640x480
+2025-11-28 01:50:33,551 - INFO - Help displayed
+2025-11-28 01:50:49,555 - INFO - Scroll up executed
+2025-11-28 01:51:29,418 - INFO - Scroll up executed
+2025-11-28 01:57:30,658 - INFO - Scroll up executed
+2025-11-28 01:57:31,497 - INFO - Scroll up executed
+2025-11-28 01:57:32,364 - INFO - Scroll up executed
+2025-11-28 01:58:41,833 - INFO - User requested quit
+2025-11-28 01:58:42,134 - INFO - Saved configuration to config.json
+2025-11-28 01:58:42,134 - INFO - Application shutdown complete
+2025-11-28 01:58:56,509 - INFO - Loaded configuration
+2025-11-28 01:58:56,572 - INFO - Loaded 6 app configurations
+2025-11-28 01:58:56,573 - INFO - AppLauncher initialized for Darwin
+2025-11-28 01:58:56,573 - INFO - Trying camera 0...
+2025-11-28 01:59:00,180 - INFO - ✓ Camera 0 works!
+2025-11-28 01:59:00,285 - INFO - Camera configured: 640x480
+2025-11-28 01:59:42,687 - INFO - Launched chrome
+2025-11-28 01:59:49,318 - INFO - Launched chrome
+2025-11-28 01:59:59,386 - INFO - Launched chrome
+2025-11-28 02:03:56,825 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:03:56,826 - INFO - Trying camera 0...
+2025-11-28 02:03:58,108 - INFO - ✓ Camera 0 works!
+2025-11-28 02:04:42,171 - INFO - App mode ACTIVATED
+2025-11-28 02:04:43,605 - INFO - App 1 selected
+2025-11-28 02:05:18,122 - INFO - App mode ACTIVATED
+2025-11-28 02:05:19,989 - INFO - App 2 selected
+2025-11-28 02:11:29,414 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:11:29,414 - INFO - Trying camera 0...
+2025-11-28 02:11:30,804 - INFO - ✓ Camera 0 works!
+2025-11-28 02:11:49,138 - INFO - App mode ACTIVATED
+2025-11-28 02:11:50,538 - INFO - App 1 selected
+2025-11-28 02:11:55,339 - INFO - App mode ACTIVATED
+2025-11-28 02:11:56,805 - INFO - App 4 selected
+2025-11-28 02:18:45,579 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:18:45,581 - INFO - Trying camera 0...
+2025-11-28 02:18:46,962 - INFO - ✓ Camera 0 works!
+2025-11-28 02:18:56,902 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:26:30,808 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:26:30,808 - INFO - Trying camera 0...
+2025-11-28 02:26:32,193 - INFO - ✓ Camera 0 works!
+2025-11-28 02:26:36,239 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:33:48,320 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:33:48,321 - INFO - Trying camera 0...
+2025-11-28 02:33:49,734 - INFO - ✓ Camera 0 works!
+2025-11-28 02:34:16,440 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:36:56,802 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:36:56,802 - INFO - Trying camera 0...
+2025-11-28 02:36:58,165 - INFO - ✓ Camera 0 works!
+2025-11-28 02:37:08,003 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:37:34,825 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:41:03,685 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:41:03,685 - INFO - Trying camera 0...
+2025-11-28 02:41:05,026 - INFO - ✓ Camera 0 works!
+2025-11-28 02:41:08,806 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:41:40,826 - INFO - App mode ACTIVATED
+2025-11-28 02:41:42,059 - INFO - App 1 selected
+2025-11-28 02:43:03,493 - INFO - Swipe mode ACTIVATED
+2025-11-28 02:45:31,486 - INFO - AppLauncher initialized for Darwin
+2025-11-28 02:45:31,487 - INFO - Trying camera 0...
+2025-11-28 02:45:32,838 - INFO - ✓ Camera 0 works!
+2025-11-28 03:04:50,836 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:04:51,898 - INFO - Trying camera 0...
+2025-11-28 03:04:53,316 - INFO - ✓ Camera 0 works!
+2025-11-28 03:07:56,960 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:07:56,960 - INFO - Trying camera 0...
+2025-11-28 03:07:58,303 - INFO - ✓ Camera 0 works!
+2025-11-28 03:11:09,895 - INFO - Loaded configuration
+2025-11-28 03:11:09,961 - INFO - Loaded 6 app configurations
+2025-11-28 03:11:09,961 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:11:09,961 - INFO - Trying camera 0...
+2025-11-28 03:11:11,366 - INFO - ✓ Camera 0 works!
+2025-11-28 03:11:11,469 - INFO - Camera configured: 640x480
+2025-11-28 03:11:24,487 - INFO - Launched chrome
+2025-11-28 03:11:31,357 - INFO - Launched chrome
+2025-11-28 03:12:09,876 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:12:09,876 - INFO - Trying camera 0...
+2025-11-28 03:12:11,270 - INFO - ✓ Camera 0 works!
+2025-11-28 03:12:18,151 - INFO - App mode ACTIVATED
+2025-11-28 03:12:19,451 - INFO - App 1 selected
+2025-11-28 03:18:02,298 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:18:02,299 - INFO - Trying camera 0...
+2025-11-28 03:18:03,706 - INFO - ✓ Camera 0 works!
+2025-11-28 03:23:09,976 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:23:09,976 - INFO - Trying camera 0...
+2025-11-28 03:23:11,369 - INFO - ✓ Camera 0 works!
+2025-11-28 03:24:48,287 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:24:48,287 - INFO - Trying camera 0...
+2025-11-28 03:24:49,680 - INFO - ✓ Camera 0 works!
+2025-11-28 03:30:15,774 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:30:15,774 - INFO - Trying camera 0...
+2025-11-28 03:30:17,180 - INFO - ✓ Camera 0 works!
+2025-11-28 03:32:55,703 - INFO - AppLauncher initialized for Darwin
+2025-11-28 03:32:55,704 - INFO - Trying camera 0...
+2025-11-28 03:32:57,100 - INFO - ✓ Camera 0 works!
+2025-11-28 20:03:31,603 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:03:32,871 - INFO - Trying camera 0...
+2025-11-28 20:03:34,252 - INFO - ✓ Camera 0 works!
+2025-11-28 20:04:15,050 - INFO - App mode ACTIVATED
+2025-11-28 20:04:16,482 - INFO - App 1 selected
+2025-11-28 20:05:43,348 - INFO - App mode ACTIVATED
+2025-11-28 20:05:45,213 - INFO - App 2 selected
+2025-11-28 20:13:29,580 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:13:30,579 - INFO - Trying camera 0...
+2025-11-28 20:13:32,002 - INFO - ✓ Camera 0 works!
+2025-11-28 20:15:53,290 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:15:53,291 - INFO - Trying camera 0...
+2025-11-28 20:15:54,698 - INFO - ✓ Camera 0 works!
+2025-11-28 20:18:09,226 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:18:09,226 - INFO - Trying camera 0...
+2025-11-28 20:18:10,630 - INFO - ✓ Camera 0 works!
+2025-11-28 20:21:26,502 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:21:26,504 - INFO - Trying camera 0...
+2025-11-28 20:21:27,918 - INFO - ✓ Camera 0 works!
+2025-11-28 20:24:54,190 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:24:54,191 - INFO - Trying camera 0...
+2025-11-28 20:24:55,582 - INFO - ✓ Camera 0 works!
+2025-11-28 20:28:31,637 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:28:31,638 - INFO - Trying camera 0...
+2025-11-28 20:28:33,024 - INFO - ✓ Camera 0 works!
+2025-11-28 20:31:10,053 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:31:10,054 - INFO - Trying camera 0...
+2025-11-28 20:31:11,448 - INFO - ✓ Camera 0 works!
+2025-11-28 20:32:03,778 - INFO - AppLauncher initialized for Darwin
+2025-11-28 20:32:03,778 - INFO - Trying camera 0...
+2025-11-28 20:32:05,161 - INFO - ✓ Camera 0 works!
+2025-11-28 20:33:16,182 - INFO - App mode ACTIVATED
+2025-11-28 20:33:17,481 - INFO - App 5 selected
+2025-11-28 20:33:34,074 - INFO - App mode ACTIVATED
+2025-11-28 20:33:35,561 - INFO - App 4 selected
+2025-11-28 20:33:40,005 - INFO - App mode ACTIVATED
+2025-11-28 20:33:41,513 - INFO - App 4 selected
+2025-11-28 20:33:59,962 - INFO - App mode ACTIVATED
+2025-11-28 20:34:01,994 - INFO - App mode auto-expired
+2025-11-28 20:34:05,059 - INFO - App mode ACTIVATED
+2025-11-28 20:34:06,292 - INFO - App 1 selected
+2025-11-28 20:34:11,390 - INFO - App mode ACTIVATED
+2025-11-28 20:34:12,790 - INFO - App 2 selected
+2025-11-28 20:34:18,554 - INFO - App mode ACTIVATED
+2025-11-28 20:34:19,920 - INFO - App 3 selected
+2025-11-28 20:34:25,451 - INFO - App mode ACTIVATED
+2025-11-28 20:34:27,072 - INFO - App 4 selected
+2025-11-28 20:34:31,614 - INFO - App mode ACTIVATED
